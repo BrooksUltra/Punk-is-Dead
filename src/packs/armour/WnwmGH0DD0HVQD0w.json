@@ -1,0 +1,23 @@
+{
+ "_id": "WnwmGH0DD0HVQD0w",
+ "_key": "!items!WnwmGH0DD0HVQD0w",
+ "name": "Padded leather and studs",
+ "type": "armour",
+ "img": "systems/punk-is-dead/assets/icons/leather.svg",
+ "system": {
+  "description": "<p>Soaks d4. DR+2 on DEFT tests, dodging included.</p><p><em>Rulebook p.30–31</em></p>",
+  "reduction": "1d4",
+  "price": 100,
+  "deftPenalty": 2,
+  "defenceAdjust": 0,
+  "isShield": false,
+  "breakable": false,
+  "equipped": true,
+  "broken": false
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

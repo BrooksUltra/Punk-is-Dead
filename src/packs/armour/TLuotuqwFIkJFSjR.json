@@ -1,0 +1,23 @@
+{
+ "_id": "TLuotuqwFIkJFSjR",
+ "_key": "!items!TLuotuqwFIkJFSjR",
+ "name": "Crash cymbal shield",
+ "type": "armour",
+ "img": "systems/punk-is-dead/assets/icons/cymbal.svg",
+ "system": {
+  "description": "<p>Drummer kit: soaks d4 while carried as a shield, but DEFT tests are DR+2.</p><p><em>Rulebook p.39</em></p>",
+  "reduction": "1d4",
+  "price": 0,
+  "deftPenalty": 2,
+  "defenceAdjust": 0,
+  "isShield": true,
+  "breakable": false,
+  "equipped": true,
+  "broken": false
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}
