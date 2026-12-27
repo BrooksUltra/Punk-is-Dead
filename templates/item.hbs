@@ -1,0 +1,19 @@
+<div class="pid-sheet">
+  <div class="pid-top"><img class="pid-portrait" src="{{item.img}}" data-action="editImage" data-edit="img">
+    <input class="pid-name" type="text" name="name" value="{{item.name}}"></div>
+  {{#if isWeapon}}<label>Damage <input type="text" name="system.damage" value="{{system.damage}}"></label>
+    <label>Ranged (YEET) <input type="checkbox" name="system.ranged" {{checked system.ranged}}></label>
+    <label>Broken <input type="checkbox" name="system.broken" {{checked system.broken}}></label>
+    <label>Ammo <input type="number" name="system.ammo.value" value="{{system.ammo.value}}"></label>{{/if}}
+  {{#if isArmour}}<label>Damage soaked <input type="text" name="system.reduction" value="{{system.reduction}}"></label>
+    <label>DEFT DR penalty <input type="number" name="system.deftPenalty" value="{{system.deftPenalty}}"></label>
+    <label>Shield <input type="checkbox" name="system.isShield" {{checked system.isShield}}></label>
+    <label>Broken <input type="checkbox" name="system.broken" {{checked system.broken}}></label>{{/if}}
+  {{#if isGear}}<label>Quantity <input type="number" name="system.quantity" value="{{system.quantity}}"></label>
+    <label>Heals (dice) <input type="text" name="system.heals" value="{{system.heals}}"></label>{{/if}}
+  {{#if isFuckery}}<label>Uses left <input type="number" name="system.uses.value" value="{{system.uses.value}}"></label>
+    <label>Uses max <input type="number" name="system.uses.max" value="{{system.uses.max}}"></label>{{/if}}
+  {{#if isRole}}<label>Starting cash <input type="text" name="system.cash" value="{{system.cash}}"></label>{{/if}}
+  {{#unless isRole}}{{#unless isFuckery}}<label>Price £ <input type="number" name="system.price" value="{{system.price}}"></label>{{/unless}}{{/unless}}
+  <section class="pid-bio">{{{description}}}</section>
+</div>

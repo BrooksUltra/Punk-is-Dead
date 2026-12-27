@@ -1,0 +1,55 @@
+<div class="pid-sheet">
+  <header class="pid-title">PUNK IS DEAD<small>BAND MEMBER SHEET</small></header>
+  <div class="pid-top">
+    <img class="pid-portrait" src="{{actor.img}}" data-action="editImage" data-edit="img">
+    <div class="pid-banners">
+      <label>BAND<input type="text" name="system.band" value="{{system.band}}"></label>
+      <label>NAME<input type="text" name="name" value="{{actor.name}}"></label>
+      <label>ROLE<span {{#if role}}data-item-id="{{role.id}}"{{/if}}>{{#if role}}<a data-action="edit">{{role.name}}</a>{{else}}drag one here{{/if}}</span></label>
+    </div>
+  </div>
+  <div class="pid-abilities">
+    {{#each abilities}}<div class="pid-ability"><a data-action="test" data-ability="{{key}}">{{label}}</a>
+      <input type="number" name="system.abilities.{{key}}" value="{{value}}"></div>{{/each}}
+  </div>
+  <div class="pid-tools">
+    <button type="button" data-action="rollUp">Roll up</button><button type="button" data-action="fixup">Fix up (d4)</button>
+    <button type="button" data-action="sleep">Sleep (d6)</button><button type="button" data-action="session">New session</button>
+    <button type="button" data-action="improve">Get better</button>
+  </div>
+  <div class="pid-columns">
+    <section class="pid-gear">
+      <h2>GEAR <small class="{{#if overloaded}}pid-over{{/if}}">{{carried}}/{{capacity}}</small></h2>
+      <ul>
+        {{#each weapons}}<li class="draggable" data-item-id="{{id}}"><img src="{{img}}"><a data-action="attack">{{name}} ({{system.damage}})</a>
+          {{#if system.ammo.tracked}}<span>{{system.ammo.value}} ammo</span>{{/if}}{{#if system.broken}}<b>BROKEN</b>{{/if}}
+          <i class="fa-solid fa-pen" data-action="edit"></i><i class="fa-solid fa-trash" data-action="remove"></i></li>{{/each}}
+        {{#each armour}}<li class="draggable" data-item-id="{{id}}"><img src="{{img}}"><span>{{name}}{{#if system.reduction}} (-{{system.reduction}}){{/if}}</span>
+          {{#if system.broken}}<b>BROKEN</b>{{/if}}<a data-action="toggle" data-field="equipped">{{#if system.equipped}}worn{{else}}stowed{{/if}}</a>
+          <i class="fa-solid fa-pen" data-action="edit"></i><i class="fa-solid fa-trash" data-action="remove"></i></li>{{/each}}
+        {{#each gear}}<li class="draggable" data-item-id="{{id}}"><img src="{{img}}"><span>{{name}} ×{{system.quantity}}</span>
+          {{#if system.heals}}<a data-action="heal">use</a>{{/if}}
+          <i class="fa-solid fa-pen" data-action="edit"></i><i class="fa-solid fa-trash" data-action="remove"></i></li>{{/each}}
+      </ul>
+    </section>
+    <section>
+      <h2>CASH £</h2><input type="number" name="system.cash" value="{{system.cash}}">
+      <h2>QUANTUM FUCKERY</h2>
+      <ul>{{#each fuckery}}<li class="draggable" data-item-id="{{id}}"><img src="{{img}}"><a data-action="use">{{name}}</a>
+        {{#if system.uses.max}}<span>{{system.uses.value}}/{{system.uses.max}}</span>{{/if}}
+        <i class="fa-solid fa-pen" data-action="edit"></i><i class="fa-solid fa-trash" data-action="remove"></i></li>{{/each}}</ul>
+      <label>Brain fog <input type="number" name="system.brainFog" value="{{system.brainFog}}"></label>
+    </section>
+  </div>
+  <div class="pid-bottom">
+    <section class="pid-creativity"><h2>CREATIVITY POINTS</h2>
+      <input type="number" name="system.creativity" value="{{system.creativity}}" min="0" max="5">
+      <p>Band pool: <b>{{pool}}</b> <a data-action="pool" data-delta="-1">−</a> <a data-action="pool" data-delta="1">+</a></p>
+      {{#if isGM}}<button type="button" data-action="startPool">Roll starting pool</button><button type="button" data-action="gig">Play a gig</button>{{/if}}
+    </section>
+    <section class="pid-hp"><h2>HIT POINTS</h2>
+      <input type="number" name="system.hp.value" value="{{system.hp.value}}"> / <input type="number" name="system.hp.max" value="{{system.hp.max}}">
+    </section>
+  </div>
+  <section class="pid-bio">{{{biography}}}</section>
+</div>

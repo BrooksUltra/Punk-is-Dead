@@ -1,0 +1,30 @@
+{
+  "id": "punk-is-dead",
+  "title": "Punk is Dead (private home game)",
+  "description": "Unofficial private system for a home game of Punk is Dead by Tim Roberts (Critical Kit). Not for distribution. You need the rulebook to play.",
+  "version": "0.1.0",
+  "compatibility": { "minimum": "14", "verified": "14" },
+  "authors": [{ "name": "Keith" }],
+  "esmodules": ["punk-is-dead.mjs"],
+  "styles": ["styles/system.css"],
+  "languages": [{ "lang": "en", "name": "English", "path": "lang/en.json" }],
+  "documentTypes": {
+    "Actor": { "bandMember": { "htmlFields": ["biography"] }, "badGuy": { "htmlFields": ["description"] } },
+    "Item": { "role": { "htmlFields": ["description"] }, "fuckery": { "htmlFields": ["description"] }, "weapon": { "htmlFields": ["description"] }, "armour": { "htmlFields": ["description"] }, "gear": { "htmlFields": ["description"] } }
+  },
+  "packs": [
+    { "name": "roles", "label": "PiD: Roles", "type": "Item", "system": "punk-is-dead", "path": "packs/roles" },
+    { "name": "quantum-fuckery", "label": "PiD: Quantum Fuckery", "type": "Item", "system": "punk-is-dead", "path": "packs/quantum-fuckery" },
+    { "name": "weapons", "label": "PiD: Weapons", "type": "Item", "system": "punk-is-dead", "path": "packs/weapons" },
+    { "name": "armour", "label": "PiD: Threads and Shields", "type": "Item", "system": "punk-is-dead", "path": "packs/armour" },
+    { "name": "gear", "label": "PiD: Gear and Loot", "type": "Item", "system": "punk-is-dead", "path": "packs/gear" },
+    { "name": "bad-guys", "label": "PiD: Bad Guys", "type": "Actor", "system": "punk-is-dead", "path": "packs/bad-guys" },
+    { "name": "tables", "label": "PiD: Roll Tables", "type": "RollTable", "system": "punk-is-dead", "path": "packs/tables" }
+  ],
+  "relationships": { "recommends": [{ "id": "dice-so-nice", "type": "module" }] },
+  "socket": true,
+  "initiative": "1d6",
+  "grid": { "distance": 5, "units": "ft" },
+  "primaryTokenAttribute": "hp",
+  "secondaryTokenAttribute": null
+}

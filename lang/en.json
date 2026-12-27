@@ -1,0 +1,3 @@
+{ "TYPES": {
+ "Actor": { "bandMember": "Band Member", "badGuy": "Bad Guy" },
+ "Item": { "role": "Role", "fuckery": "Quantum Fuckery", "weapon": "Weapon", "armour": "Threads / Shield", "gear": "Gear" } } }

@@ -1,0 +1,17 @@
+<div class="pid-sheet">
+  <div class="pid-top"><img class="pid-portrait" src="{{actor.img}}" data-action="editImage" data-edit="img">
+    <input class="pid-name" type="text" name="name" value="{{actor.name}}"></div>
+  <div class="pid-stats">
+    <label>HP <input type="number" name="system.hp.value" value="{{system.hp.value}}"> / <input type="number" name="system.hp.max" value="{{system.hp.max}}"></label>
+    <label>Morale <input type="number" name="system.morale" value="{{system.morale}}"></label>
+    <label>Armour <input type="text" name="system.armour" value="{{system.armour}}"></label>
+  </div>
+  <button type="button" data-action="morale">Test morale</button>
+  <h2>ATTACKS</h2>
+  {{#each system.attacks}}<div class="pid-attack">
+    <input type="text" name="system.attacks.{{@index}}.name" value="{{name}}"><input type="text" name="system.attacks.{{@index}}.damage" value="{{damage}}">
+    <button type="button" data-action="attack" data-index="{{@index}}">Use</button><a data-action="removeAttack" data-index="{{@index}}">✕</a>
+    <textarea name="system.attacks.{{@index}}.note">{{note}}</textarea></div>{{/each}}
+  <button type="button" data-action="addAttack">Add attack</button>
+  <section class="pid-bio">{{{description}}}</section>
+</div>
