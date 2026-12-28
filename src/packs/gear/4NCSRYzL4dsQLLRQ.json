@@ -1,0 +1,18 @@
+{
+ "_id": "4NCSRYzL4dsQLLRQ",
+ "_key": "!items!4NCSRYzL4dsQLLRQ",
+ "name": "Gas mask",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/clothing.svg",
+ "system": {
+  "description": "<p>Loot and shopping table.</p><p><em>Rulebook p.76</em></p>",
+  "price": 30,
+  "quantity": 1,
+  "heals": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

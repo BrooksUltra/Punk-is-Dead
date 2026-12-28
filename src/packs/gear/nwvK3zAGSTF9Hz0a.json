@@ -1,0 +1,18 @@
+{
+ "_id": "nwvK3zAGSTF9Hz0a",
+ "_key": "!items!nwvK3zAGSTF9Hz0a",
+ "name": "Pair of walkie talkies",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/radio.svg",
+ "system": {
+  "description": "<p>Loot and shopping table.</p><p><em>Rulebook p.76</em></p>",
+  "price": 30,
+  "quantity": 1,
+  "heals": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

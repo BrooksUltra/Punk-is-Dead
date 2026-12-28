@@ -1,0 +1,18 @@
+{
+ "_id": "WCk7LlJYG7zRfess",
+ "_key": "!items!WCk7LlJYG7zRfess",
+ "name": "Audio cable",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/cable.svg",
+ "system": {
+  "description": "<p>d20+10 feet of it.</p><p><em>Rulebook p.23</em></p>",
+  "price": 0,
+  "quantity": 1,
+  "heals": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

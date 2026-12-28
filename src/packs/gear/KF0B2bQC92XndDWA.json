@@ -1,0 +1,18 @@
+{
+ "_id": "KF0B2bQC92XndDWA",
+ "_key": "!items!KF0B2bQC92XndDWA",
+ "name": "Roll of linoleum",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/bag.svg",
+ "system": {
+  "description": "<p>Bits and pieces for life on the road.</p><p><em>Rulebook p.23</em></p>",
+  "price": 0,
+  "quantity": 1,
+  "heals": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

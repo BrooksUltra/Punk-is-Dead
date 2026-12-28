@@ -1,0 +1,18 @@
+{
+ "_id": "ReIclwUtgzJHZE8m",
+ "_key": "!items!ReIclwUtgzJHZE8m",
+ "name": "Guitar strings",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/cable.svg",
+ "system": {
+  "description": "<p>Loot and shopping table.</p><p><em>Rulebook p.76</em></p>",
+  "price": 5,
+  "quantity": 1,
+  "heals": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

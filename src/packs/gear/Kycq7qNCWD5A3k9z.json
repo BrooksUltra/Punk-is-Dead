@@ -1,0 +1,18 @@
+{
+ "_id": "Kycq7qNCWD5A3k9z",
+ "_key": "!items!Kycq7qNCWD5A3k9z",
+ "name": "Tour bus",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/van.svg",
+ "system": {
+  "description": "<p>Daily running cost £50.</p><p><em>Rulebook p.59</em></p>",
+  "price": 1000,
+  "quantity": 1,
+  "heals": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

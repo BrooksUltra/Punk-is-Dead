@@ -1,0 +1,18 @@
+{
+ "_id": "Og2t6mOa3YfowMzA",
+ "_key": "!items!Og2t6mOa3YfowMzA",
+ "name": "C45 cassette",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/tape.svg",
+ "system": {
+  "description": "<p>Loot and shopping table.</p><p><em>Rulebook p.76</em></p>",
+  "price": 3,
+  "quantity": 1,
+  "heals": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

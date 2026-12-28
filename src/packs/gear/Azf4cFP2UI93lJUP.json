@@ -1,0 +1,18 @@
+{
+ "_id": "Azf4cFP2UI93lJUP",
+ "_key": "!items!Azf4cFP2UI93lJUP",
+ "name": "Small unlabelled bottle of d6 pills",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/pills.svg",
+ "system": {
+  "description": "<p>Loot and shopping table.</p><p><em>Rulebook p.76</em></p>",
+  "price": 4,
+  "quantity": 1,
+  "heals": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

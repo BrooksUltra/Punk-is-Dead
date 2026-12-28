@@ -1,0 +1,18 @@
+{
+ "_id": "lKvLgQJDWBj9rMK6",
+ "_key": "!items!lKvLgQJDWBj9rMK6",
+ "name": "Horse and cart",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/van.svg",
+ "system": {
+  "description": "<p>Daily running cost £2.</p><p><em>Rulebook p.59</em></p>",
+  "price": 50,
+  "quantity": 1,
+  "heals": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

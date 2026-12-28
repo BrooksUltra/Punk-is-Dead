@@ -1,0 +1,18 @@
+{
+ "_id": "wmiaP8p9XvigK0Nq",
+ "_key": "!items!wmiaP8p9XvigK0Nq",
+ "name": "Two loaded dice",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/bag.svg",
+ "system": {
+  "description": "<p>Loot and shopping table.</p><p><em>Rulebook p.76</em></p>",
+  "price": 5,
+  "quantity": 1,
+  "heals": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "_id": "2kwxebbgDzUIIiig",
+ "_key": "!items!2kwxebbgDzUIIiig",
+ "name": "Drumsticks or brushes",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/instrument.svg",
+ "system": {
+  "description": "<p>Loot and shopping table.</p><p><em>Rulebook p.76</em></p>",
+  "price": 5,
+  "quantity": 1,
+  "heals": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

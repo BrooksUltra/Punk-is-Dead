@@ -1,0 +1,18 @@
+{
+ "_id": "rJfqaaANl4p7UOfK",
+ "_key": "!items!rJfqaaANl4p7UOfK",
+ "name": "Megaphone",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/radio.svg",
+ "system": {
+  "description": "<p>Loot and shopping table.</p><p><em>Rulebook p.76</em></p>",
+  "price": 9,
+  "quantity": 1,
+  "heals": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

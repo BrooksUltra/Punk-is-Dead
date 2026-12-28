@@ -1,0 +1,18 @@
+{
+ "_id": "tqwE0n5GRFAtyaGk",
+ "_key": "!items!tqwE0n5GRFAtyaGk",
+ "name": "A pet mouse",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/paw.svg",
+ "system": {
+  "description": "<p>Loot and shopping table.</p><p><em>Rulebook p.76</em></p>",
+  "price": 2,
+  "quantity": 1,
+  "heals": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

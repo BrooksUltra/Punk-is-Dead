@@ -1,0 +1,18 @@
+{
+ "_id": "DuuCpAnV40zpGmIg",
+ "_key": "!items!DuuCpAnV40zpGmIg",
+ "name": "Replacement limb",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/tools.svg",
+ "system": {
+  "description": "<p>Black market augmentation.</p><p><em>Rulebook p.21</em></p>",
+  "price": 150,
+  "quantity": 1,
+  "heals": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

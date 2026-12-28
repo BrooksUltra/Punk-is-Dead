@@ -1,0 +1,18 @@
+{
+ "_id": "MoXXXToH2yo4gopA",
+ "_key": "!items!MoXXXToH2yo4gopA",
+ "name": "Backpack",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/bag.svg",
+ "system": {
+  "description": "<p>Loot and shopping table.</p><p><em>Rulebook p.76</em></p>",
+  "price": 12,
+  "quantity": 1,
+  "heals": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

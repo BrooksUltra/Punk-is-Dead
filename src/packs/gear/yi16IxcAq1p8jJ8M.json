@@ -1,0 +1,18 @@
+{
+ "_id": "yi16IxcAq1p8jJ8M",
+ "_key": "!items!yi16IxcAq1p8jJ8M",
+ "name": "Amp",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/radio.svg",
+ "system": {
+  "description": "<p>Loot and shopping table.</p><p><em>Rulebook p.76</em></p>",
+  "price": 60,
+  "quantity": 1,
+  "heals": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

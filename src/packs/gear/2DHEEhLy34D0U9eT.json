@@ -1,0 +1,18 @@
+{
+ "_id": "2DHEEhLy34D0U9eT",
+ "_key": "!items!2DHEEhLy34D0U9eT",
+ "name": "Makeshift shield",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/shield.svg",
+ "system": {
+  "description": "<p>Add the Shield from the armour compendium.</p><p><em>Rulebook p.23</em></p>",
+  "price": 0,
+  "quantity": 1,
+  "heals": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

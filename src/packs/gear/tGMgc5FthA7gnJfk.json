@@ -1,0 +1,18 @@
+{
+ "_id": "tGMgc5FthA7gnJfk",
+ "_key": "!items!tGMgc5FthA7gnJfk",
+ "name": "Medical kit (4 uses, heals d6)",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/medkit.svg",
+ "system": {
+  "description": "<p>Loot and shopping table.</p><p><em>Rulebook p.76</em></p>",
+  "price": 12,
+  "quantity": 4,
+  "heals": "1d6"
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

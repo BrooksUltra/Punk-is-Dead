@@ -1,0 +1,18 @@
+{
+ "_id": "0U3yo6b1ZalydnDJ",
+ "_key": "!items!0U3yo6b1ZalydnDJ",
+ "name": "Cigarettes and a lighter",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/bag.svg",
+ "system": {
+  "description": "<p>Bits and pieces for life on the road.</p><p><em>Rulebook p.23</em></p>",
+  "price": 0,
+  "quantity": 1,
+  "heals": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

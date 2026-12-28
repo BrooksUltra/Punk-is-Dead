@@ -1,0 +1,18 @@
+{
+ "_id": "iPV0CnyriNPWLEBi",
+ "_key": "!items!iPV0CnyriNPWLEBi",
+ "name": "Flare gun and flares",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/torch.svg",
+ "system": {
+  "description": "<p>Comes with d6 flares.</p><p><em>Rulebook p.23</em></p>",
+  "price": 0,
+  "quantity": 1,
+  "heals": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

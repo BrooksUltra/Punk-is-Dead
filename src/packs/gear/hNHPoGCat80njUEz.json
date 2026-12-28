@@ -1,0 +1,18 @@
+{
+ "_id": "hNHPoGCat80njUEz",
+ "_key": "!items!hNHPoGCat80njUEz",
+ "name": "Steel comb",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/tools.svg",
+ "system": {
+  "description": "<p>Bits and pieces for life on the road.</p><p><em>Rulebook p.23</em></p>",
+  "price": 0,
+  "quantity": 1,
+  "heals": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

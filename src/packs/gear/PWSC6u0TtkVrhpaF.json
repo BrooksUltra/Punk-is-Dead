@@ -1,0 +1,18 @@
+{
+ "_id": "PWSC6u0TtkVrhpaF",
+ "_key": "!items!PWSC6u0TtkVrhpaF",
+ "name": "Day of food",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/food.svg",
+ "system": {
+  "description": "<p>Bits and pieces for life on the road.</p><p><em>Rulebook p.23</em></p>",
+  "price": 0,
+  "quantity": 1,
+  "heals": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

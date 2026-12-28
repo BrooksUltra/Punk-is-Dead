@@ -1,0 +1,18 @@
+{
+ "_id": "2A36hZUMkLMsC6iF",
+ "_key": "!items!2A36hZUMkLMsC6iF",
+ "name": "Camper van",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/van.svg",
+ "system": {
+  "description": "<p>Daily running cost £20.</p><p><em>Rulebook p.59</em></p>",
+  "price": 200,
+  "quantity": 1,
+  "heals": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

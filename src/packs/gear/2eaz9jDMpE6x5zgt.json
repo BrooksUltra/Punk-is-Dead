@@ -1,0 +1,18 @@
+{
+ "_id": "2eaz9jDMpE6x5zgt",
+ "_key": "!items!2eaz9jDMpE6x5zgt",
+ "name": "A handful of pills",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/pills.svg",
+ "system": {
+  "description": "<p>Bits and pieces for life on the road.</p><p><em>Rulebook p.23</em></p>",
+  "price": 0,
+  "quantity": 1,
+  "heals": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

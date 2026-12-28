@@ -1,0 +1,18 @@
+{
+ "_id": "b6TDIcHCjnYG09zQ",
+ "_key": "!items!b6TDIcHCjnYG09zQ",
+ "name": "3 feet of rope",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/cable.svg",
+ "system": {
+  "description": "<p>Loot and shopping table.</p><p><em>Rulebook p.76</em></p>",
+  "price": 10,
+  "quantity": 1,
+  "heals": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

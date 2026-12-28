@@ -1,0 +1,18 @@
+{
+ "_id": "KRuIxQ8zGD6ZP5Kp",
+ "_key": "!items!KRuIxQ8zGD6ZP5Kp",
+ "name": "Pet mouse",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/paw.svg",
+ "system": {
+  "description": "<p>Bits and pieces for life on the road.</p><p><em>Rulebook p.23</em></p>",
+  "price": 0,
+  "quantity": 1,
+  "heals": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

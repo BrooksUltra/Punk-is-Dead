@@ -1,0 +1,18 @@
+{
+ "_id": "DwLUykuDQUgaZENk",
+ "_key": "!items!DwLUykuDQUgaZENk",
+ "name": "Crossbow bolts",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/crossbow.svg",
+ "system": {
+  "description": "<p>Bits and pieces for life on the road.</p><p><em>Rulebook p.23</em></p>",
+  "price": 0,
+  "quantity": 1,
+  "heals": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

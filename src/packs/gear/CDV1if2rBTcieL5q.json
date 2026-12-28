@@ -1,0 +1,18 @@
+{
+ "_id": "CDV1if2rBTcieL5q",
+ "_key": "!items!CDV1if2rBTcieL5q",
+ "name": "Boom box",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/boombox.svg",
+ "system": {
+  "description": "<p>Loot and shopping table.</p><p><em>Rulebook p.76</em></p>",
+  "price": 100,
+  "quantity": 1,
+  "heals": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

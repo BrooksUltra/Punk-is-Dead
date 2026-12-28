@@ -1,0 +1,18 @@
+{
+ "_id": "grtd0vZxB4oebi3O",
+ "_key": "!items!grtd0vZxB4oebi3O",
+ "name": "Deck of playing cards",
+ "type": "gear",
+ "img": "systems/punk-is-dead/assets/icons/bag.svg",
+ "system": {
+  "description": "<p>Bits and pieces for life on the road.</p><p><em>Rulebook p.23</em></p>",
+  "price": 0,
+  "quantity": 1,
+  "heals": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}
