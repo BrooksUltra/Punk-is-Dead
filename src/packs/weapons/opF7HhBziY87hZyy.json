@@ -1,0 +1,24 @@
+{
+ "_id": "opF7HhBziY87hZyy",
+ "_key": "!items!opF7HhBziY87hZyy",
+ "name": "Pocket knife",
+ "type": "weapon",
+ "img": "systems/punk-is-dead/assets/icons/knife.svg",
+ "system": {
+  "description": "<p>Close up: tests NNGH.</p><p><em>Rulebook p.26–29</em></p>",
+  "damage": "1d6",
+  "ranged": false,
+  "price": 0,
+  "broken": false,
+  "ammo": {
+   "tracked": false,
+   "value": 0
+  },
+  "fuel": 0
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "_id": "ot77dNj0G06E6MHH",
+ "_key": "!items!ot77dNj0G06E6MHH",
+ "name": "Eight-ball in a sock",
+ "type": "weapon",
+ "img": "systems/punk-is-dead/assets/icons/eightball.svg",
+ "system": {
+  "description": "<p>Close up: tests NNGH.</p><p><em>Rulebook p.26–29</em></p>",
+  "damage": "1d6",
+  "ranged": false,
+  "price": 0,
+  "broken": false,
+  "ammo": {
+   "tracked": false,
+   "value": 0
+  },
+  "fuel": 0
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

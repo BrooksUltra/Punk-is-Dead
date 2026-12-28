@@ -1,0 +1,28 @@
+{
+ "_id": "FEAUruDy0sJnTg8M",
+ "_key": "!items!FEAUruDy0sJnTg8M",
+ "name": "Breaker",
+ "type": "role",
+ "img": "systems/punk-is-dead/assets/icons/breaker.svg",
+ "system": {
+  "description": "<p>All-rounder who turns the floor into a canvas.</p><p><em>Rulebook p.48–49</em></p>",
+  "cash": "(1d2)*5",
+  "bonus": [
+   "deft",
+   "tough",
+   "nngh"
+  ],
+  "choose": 0,
+  "condition": "",
+  "gear": [
+   "Roll of linoleum"
+  ],
+  "fuckeryDie": "1d6",
+  "specialityDie": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

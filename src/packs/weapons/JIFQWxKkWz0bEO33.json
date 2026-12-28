@@ -1,0 +1,24 @@
+{
+ "_id": "JIFQWxKkWz0bEO33",
+ "_key": "!items!JIFQWxKkWz0bEO33",
+ "name": "Steak tenderiser",
+ "type": "weapon",
+ "img": "systems/punk-is-dead/assets/icons/tenderiser.svg",
+ "system": {
+  "description": "<p>Close up: tests NNGH.</p><p><em>Rulebook p.26–29</em></p>",
+  "damage": "1d6",
+  "ranged": false,
+  "price": 0,
+  "broken": false,
+  "ammo": {
+   "tracked": false,
+   "value": 0
+  },
+  "fuel": 0
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

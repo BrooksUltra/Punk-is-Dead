@@ -1,0 +1,26 @@
+{
+ "_id": "CFVO8nVhYYqapoSs",
+ "_key": "!items!CFVO8nVhYYqapoSs",
+ "name": "Emcee",
+ "type": "role",
+ "img": "systems/punk-is-dead/assets/icons/emcee.svg",
+ "system": {
+  "description": "<p>Master of words.</p><p><em>Rulebook p.44–45</em></p>",
+  "cash": "1d20*3",
+  "bonus": [
+   "presence"
+  ],
+  "choose": 0,
+  "condition": "recalling information or research",
+  "gear": [
+   "Jewellery worth £100"
+  ],
+  "fuckeryDie": "1d6",
+  "specialityDie": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

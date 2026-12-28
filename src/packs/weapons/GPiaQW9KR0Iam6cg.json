@@ -1,0 +1,24 @@
+{
+ "_id": "GPiaQW9KR0Iam6cg",
+ "_key": "!items!GPiaQW9KR0Iam6cg",
+ "name": "The truncheon thing",
+ "type": "weapon",
+ "img": "systems/punk-is-dead/assets/icons/truncheon.svg",
+ "system": {
+  "description": "<p>Close up: tests NNGH.</p><p><em>Rulebook p.26–29</em></p>",
+  "damage": "1d6",
+  "ranged": false,
+  "price": 0,
+  "broken": false,
+  "ammo": {
+   "tracked": false,
+   "value": 0
+  },
+  "fuel": 0
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

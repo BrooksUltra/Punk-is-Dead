@@ -1,0 +1,26 @@
+{
+ "_id": "SJuLX691FUDYMYcZ",
+ "_key": "!items!SJuLX691FUDYMYcZ",
+ "name": "Vocals",
+ "type": "role",
+ "img": "systems/punk-is-dead/assets/icons/vocals.svg",
+ "system": {
+  "description": "<p>Front of stage, all charisma.</p><p><em>Rulebook p.34–35</em></p>",
+  "cash": "1d8*10",
+  "bonus": [
+   "presence"
+  ],
+  "choose": 0,
+  "condition": "persuading, befriending, lying or manipulating",
+  "gear": [
+   "Small megaphone"
+  ],
+  "fuckeryDie": "1d6",
+  "specialityDie": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

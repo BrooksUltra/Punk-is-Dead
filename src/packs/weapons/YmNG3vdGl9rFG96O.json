@@ -1,0 +1,24 @@
+{
+ "_id": "YmNG3vdGl9rFG96O",
+ "_key": "!items!YmNG3vdGl9rFG96O",
+ "name": "Barbed whip",
+ "type": "weapon",
+ "img": "systems/punk-is-dead/assets/icons/cable.svg",
+ "system": {
+  "description": "<p>Found on the loot table.</p><p><em>Rulebook p.76</em></p>",
+  "damage": "1d4",
+  "ranged": false,
+  "price": 8,
+  "broken": false,
+  "ammo": {
+   "tracked": false,
+   "value": 0
+  },
+  "fuel": 0
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

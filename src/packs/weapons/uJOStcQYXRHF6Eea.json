@@ -1,0 +1,24 @@
+{
+ "_id": "uJOStcQYXRHF6Eea",
+ "_key": "!items!uJOStcQYXRHF6Eea",
+ "name": "Catapult",
+ "type": "weapon",
+ "img": "systems/punk-is-dead/assets/icons/catapult.svg",
+ "system": {
+  "description": "<p>Ranged: tests YEET.</p><p><em>Rulebook p.26–29</em></p>",
+  "damage": "1d6",
+  "ranged": true,
+  "price": 0,
+  "broken": false,
+  "ammo": {
+   "tracked": false,
+   "value": 0
+  },
+  "fuel": 0
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

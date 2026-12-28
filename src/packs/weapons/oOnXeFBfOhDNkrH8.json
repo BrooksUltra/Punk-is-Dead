@@ -1,0 +1,24 @@
+{
+ "_id": "oOnXeFBfOhDNkrH8",
+ "_key": "!items!oOnXeFBfOhDNkrH8",
+ "name": "Unarmed attack",
+ "type": "weapon",
+ "img": "systems/punk-is-dead/assets/icons/fist.svg",
+ "system": {
+  "description": "<p>Punches, kicks and the like.</p><p><em>Rulebook p.26–29</em></p>",
+  "damage": "1d2",
+  "ranged": false,
+  "price": 0,
+  "broken": false,
+  "ammo": {
+   "tracked": false,
+   "value": 0
+  },
+  "fuel": 0
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

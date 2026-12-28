@@ -1,0 +1,24 @@
+{
+ "_id": "GtZgZsryp6zCeoNv",
+ "_key": "!items!GtZgZsryp6zCeoNv",
+ "name": "Meat cleaver",
+ "type": "weapon",
+ "img": "systems/punk-is-dead/assets/icons/knife.svg",
+ "system": {
+  "description": "<p>Found on the loot table.</p><p><em>Rulebook p.76</em></p>",
+  "damage": "1d6",
+  "ranged": false,
+  "price": 20,
+  "broken": false,
+  "ammo": {
+   "tracked": false,
+   "value": 0
+  },
+  "fuel": 0
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

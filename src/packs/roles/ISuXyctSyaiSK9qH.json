@@ -1,0 +1,26 @@
+{
+ "_id": "ISuXyctSyaiSK9qH",
+ "_key": "!items!ISuXyctSyaiSK9qH",
+ "name": "Keys",
+ "type": "role",
+ "img": "systems/punk-is-dead/assets/icons/keys.svg",
+ "system": {
+  "description": "<p>Adaptable mediator and social glue.</p><p><em>Rulebook p.40–41</em></p>",
+  "cash": "1d4*10",
+  "bonus": [
+   "streetwise"
+  ],
+  "choose": 0,
+  "condition": "assessing a situation after the fact",
+  "gear": [
+   "Accordion, xylophone or mini keyboard"
+  ],
+  "fuckeryDie": "1d6",
+  "specialityDie": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "_id": "SJE9GfHhJoDxmaH0",
+ "_key": "!items!SJE9GfHhJoDxmaH0",
+ "name": "Drums",
+ "type": "role",
+ "img": "systems/punk-is-dead/assets/icons/drums.svg",
+ "system": {
+  "description": "<p>The backbone, with a temper.</p><p><em>Rulebook p.38–39</em></p>",
+  "cash": "1d6*4",
+  "bonus": [
+   "nngh",
+   "tough"
+  ],
+  "choose": 0,
+  "condition": "brute force with hands or feet",
+  "gear": [
+   "Mini drum",
+   "Crash cymbal shield"
+  ],
+  "fuckeryDie": "1d7",
+  "specialityDie": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

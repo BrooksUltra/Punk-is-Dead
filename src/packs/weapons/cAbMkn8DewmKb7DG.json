@@ -1,0 +1,24 @@
+{
+ "_id": "cAbMkn8DewmKb7DG",
+ "_key": "!items!cAbMkn8DewmKb7DG",
+ "name": "Chainsaw",
+ "type": "weapon",
+ "img": "systems/punk-is-dead/assets/icons/chainsaw.svg",
+ "system": {
+  "description": "<p>Burns £1 of petrol each combat.</p><p><em>Rulebook p.26–29</em></p>",
+  "damage": "1d10",
+  "ranged": false,
+  "price": 0,
+  "broken": false,
+  "ammo": {
+   "tracked": false,
+   "value": 0
+  },
+  "fuel": 1
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "_id": "tZIHGvGzKH53wpHs",
+ "_key": "!items!tZIHGvGzKH53wpHs",
+ "name": "Crossbow",
+ "type": "weapon",
+ "img": "systems/punk-is-dead/assets/icons/crossbow.svg",
+ "system": {
+  "description": "<p>Comes with 10 bolts.</p><p><em>Rulebook p.26–29</em></p>",
+  "damage": "1d8",
+  "ranged": true,
+  "price": 0,
+  "broken": false,
+  "ammo": {
+   "tracked": true,
+   "value": 10
+  },
+  "fuel": 0
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

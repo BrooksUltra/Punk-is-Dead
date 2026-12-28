@@ -1,0 +1,24 @@
+{
+ "_id": "jfvD4sPeOxC2dygO",
+ "_key": "!items!jfvD4sPeOxC2dygO",
+ "name": "DJ",
+ "type": "role",
+ "img": "systems/punk-is-dead/assets/icons/dj.svg",
+ "system": {
+  "description": "<p>Multitasker on the wheels of steel.</p><p><em>Rulebook p.46–47</em></p>",
+  "cash": "1d10*3",
+  "bonus": [],
+  "choose": 2,
+  "condition": "",
+  "gear": [
+   "Favourite vinyl and shoulder case"
+  ],
+  "fuckeryDie": "1d6",
+  "specialityDie": ""
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

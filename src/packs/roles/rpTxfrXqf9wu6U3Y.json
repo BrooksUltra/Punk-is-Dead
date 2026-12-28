@@ -1,0 +1,26 @@
+{
+ "_id": "rpTxfrXqf9wu6U3Y",
+ "_key": "!items!rpTxfrXqf9wu6U3Y",
+ "name": "Guitar",
+ "type": "role",
+ "img": "systems/punk-is-dead/assets/icons/guitar.svg",
+ "system": {
+  "description": "<p>Leads from the back, steps up when needed.</p><p><em>Rulebook p.36–37</em></p>",
+  "cash": "1d6*10",
+  "bonus": [
+   "deft"
+  ],
+  "choose": 0,
+  "condition": "nimble work with your hands",
+  "gear": [
+   "Banjo, ukulele or mini guitar"
+  ],
+  "fuckeryDie": "1d4",
+  "specialityDie": "1d4"
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

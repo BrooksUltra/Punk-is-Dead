@@ -1,0 +1,24 @@
+{
+ "_id": "URqqAICNrqoYHrAo",
+ "_key": "!items!URqqAICNrqoYHrAo",
+ "name": "Crutch",
+ "type": "weapon",
+ "img": "systems/punk-is-dead/assets/icons/crutch.svg",
+ "system": {
+  "description": "<p>Close up: tests NNGH.</p><p><em>Rulebook p.26–29</em></p>",
+  "damage": "1d4",
+  "ranged": false,
+  "price": 0,
+  "broken": false,
+  "ammo": {
+   "tracked": false,
+   "value": 0
+  },
+  "fuel": 0
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}
