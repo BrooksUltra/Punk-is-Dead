@@ -1,0 +1,276 @@
+{
+ "_id": "Si0bAtJQ5YeiFhuB",
+ "_key": "!tables!Si0bAtJQ5YeiFhuB",
+ "name": "Teenage trauma",
+ "formula": "1d20",
+ "description": "Rulebook p.78",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "results": [
+  {
+   "_id": "Y1PzcaaYLlJG7PMF",
+   "_key": "!tables.results!Si0bAtJQ5YeiFhuB.Y1PzcaaYLlJG7PMF",
+   "type": "text",
+   "name": "",
+   "description": "Escaped a gang, cult or family of total dickheads.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "YZuARDwkr5CGYUUd",
+   "_key": "!tables.results!Si0bAtJQ5YeiFhuB.YZuARDwkr5CGYUUd",
+   "type": "text",
+   "name": "",
+   "description": "Other people’s pain keeps you going.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "CxJiODu00GOrDA8x",
+   "_key": "!tables.results!Si0bAtJQ5YeiFhuB.CxJiODu00GOrDA8x",
+   "type": "text",
+   "name": "",
+   "description": "Survivor’s guilt.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "ger74Xb5wKa1OlSy",
+   "_key": "!tables.results!Si0bAtJQ5YeiFhuB.ger74Xb5wKa1OlSy",
+   "type": "text",
+   "name": "",
+   "description": "Peaked early; nothing matches the buzz.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "idAwrCBdDOV6U4o6",
+   "_key": "!tables.results!Si0bAtJQ5YeiFhuB.idAwrCBdDOV6U4o6",
+   "type": "text",
+   "name": "",
+   "description": "An unpayable debt is catching up.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "GFxRtPaHuczLlFkS",
+   "_key": "!tables.results!Si0bAtJQ5YeiFhuB.GFxRtPaHuczLlFkS",
+   "type": "text",
+   "name": "",
+   "description": "You have something nasty people want.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "vXIl1xaqn3jKauKo",
+   "_key": "!tables.results!Si0bAtJQ5YeiFhuB.vXIl1xaqn3jKauKo",
+   "type": "text",
+   "name": "",
+   "description": "There are two of you, and the nasty one is winning.",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "mJHBEh6WCqWfq4Z9",
+   "_key": "!tables.results!Si0bAtJQ5YeiFhuB.mJHBEh6WCqWfq4Z9",
+   "type": "text",
+   "name": "",
+   "description": "No stranger to betrayal.",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "tlHVc0RMi2pTYDiQ",
+   "_key": "!tables.results!Si0bAtJQ5YeiFhuB.tlHVc0RMi2pTYDiQ",
+   "type": "text",
+   "name": "",
+   "description": "Nicking things is your drug.",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "u1w2cPiwVLl2GZ0P",
+   "_key": "!tables.results!Si0bAtJQ5YeiFhuB.u1w2cPiwVLl2GZ0P",
+   "type": "text",
+   "name": "",
+   "description": "Bad relationship with money.",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "yRiV0PcGHX8Sgzrx",
+   "_key": "!tables.results!Si0bAtJQ5YeiFhuB.yRiV0PcGHX8Sgzrx",
+   "type": "text",
+   "name": "",
+   "description": "A parent was an LCV.",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "1dd3BR7oFFRwhKvE",
+   "_key": "!tables.results!Si0bAtJQ5YeiFhuB.1dd3BR7oFFRwhKvE",
+   "type": "text",
+   "name": "",
+   "description": "Hypochondriac.",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "0fZj0AlmyKYmQPDp",
+   "_key": "!tables.results!Si0bAtJQ5YeiFhuB.0fZj0AlmyKYmQPDp",
+   "type": "text",
+   "name": "",
+   "description": "Allergic to hard work.",
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "0Xjj2WgDODFj4UPQ",
+   "_key": "!tables.results!Si0bAtJQ5YeiFhuB.0Xjj2WgDODFj4UPQ",
+   "type": "text",
+   "name": "",
+   "description": "Pills, thrills and bellyaches.",
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "W2GzlYrIAvRhhGvJ",
+   "_key": "!tables.results!Si0bAtJQ5YeiFhuB.W2GzlYrIAvRhhGvJ",
+   "type": "text",
+   "name": "",
+   "description": "Trust issues.",
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "nCfL2pWpC4RVORMC",
+   "_key": "!tables.results!Si0bAtJQ5YeiFhuB.nCfL2pWpC4RVORMC",
+   "type": "text",
+   "name": "",
+   "description": "Pyromaniac.",
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "Eucz7D1kS1q6ElMT",
+   "_key": "!tables.results!Si0bAtJQ5YeiFhuB.Eucz7D1kS1q6ElMT",
+   "type": "text",
+   "name": "",
+   "description": "Compulsive liar.",
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "vmxtdVAIQFTzdDPa",
+   "_key": "!tables.results!Si0bAtJQ5YeiFhuB.vmxtdVAIQFTzdDPa",
+   "type": "text",
+   "name": "",
+   "description": "You think the devil talks to you.",
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "sfjp7CU3POTabSHY",
+   "_key": "!tables.results!Si0bAtJQ5YeiFhuB.sfjp7CU3POTabSHY",
+   "type": "text",
+   "name": "",
+   "description": "You think it’s all a TV show and you’re the star.",
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "uEnDTp1nTwU3Rshj",
+   "_key": "!tables.results!Si0bAtJQ5YeiFhuB.uEnDTp1nTwU3Rshj",
+   "type": "text",
+   "name": "",
+   "description": "Dangerously poor hygiene.",
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false
+  }
+ ],
+ "replacement": true,
+ "displayRoll": true,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

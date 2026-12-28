@@ -1,0 +1,68 @@
+{
+ "_id": "ypiIk4KFu5EkgFsE",
+ "_key": "!tables!ypiIk4KFu5EkgFsE",
+ "name": "Starting threads",
+ "formula": "1d4",
+ "description": "Rulebook p.30",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "results": [
+  {
+   "_id": "v8vtTCwexqQIfpGS",
+   "_key": "!tables.results!ypiIk4KFu5EkgFsE.v8vtTCwexqQIfpGS",
+   "type": "text",
+   "name": "",
+   "description": "T-shirt and jeans",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "IXvhfkcB4ynS7hu3",
+   "_key": "!tables.results!ypiIk4KFu5EkgFsE.IXvhfkcB4ynS7hu3",
+   "type": "text",
+   "name": "",
+   "description": "Denim",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "pzsw8eiTXI0CO0FU",
+   "_key": "!tables.results!ypiIk4KFu5EkgFsE.pzsw8eiTXI0CO0FU",
+   "type": "text",
+   "name": "",
+   "description": "Padded leather and studs",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "SA58K11TBFdeBddf",
+   "_key": "!tables.results!ypiIk4KFu5EkgFsE.SA58K11TBFdeBddf",
+   "type": "text",
+   "name": "",
+   "description": "Kevlar, kneepads, DMs and gloves",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false
+  }
+ ],
+ "replacement": true,
+ "displayRoll": true,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

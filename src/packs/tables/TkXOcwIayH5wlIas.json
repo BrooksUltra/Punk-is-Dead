@@ -1,0 +1,146 @@
+{
+ "_id": "TkXOcwIayH5wlIas",
+ "_key": "!tables!TkXOcwIayH5wlIas",
+ "name": "Starting weapon",
+ "formula": "1d10",
+ "description": "Rulebook p.26",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "results": [
+  {
+   "_id": "vP0YPZi3JQUAoAED",
+   "_key": "!tables.results!TkXOcwIayH5wlIas.vP0YPZi3JQUAoAED",
+   "type": "text",
+   "name": "",
+   "description": "Knuckle duster",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "vEXma7E8lbmnLbmi",
+   "_key": "!tables.results!TkXOcwIayH5wlIas.vEXma7E8lbmnLbmi",
+   "type": "text",
+   "name": "",
+   "description": "Steak tenderiser",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "Q4u5Wnc4kwWhBDeo",
+   "_key": "!tables.results!TkXOcwIayH5wlIas.Q4u5Wnc4kwWhBDeo",
+   "type": "text",
+   "name": "",
+   "description": "Catapult",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "HOddsNhBG9QEWW0r",
+   "_key": "!tables.results!TkXOcwIayH5wlIas.HOddsNhBG9QEWW0r",
+   "type": "text",
+   "name": "",
+   "description": "Crutch",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "vd6O7ZopUyLCDPwV",
+   "_key": "!tables.results!TkXOcwIayH5wlIas.vd6O7ZopUyLCDPwV",
+   "type": "text",
+   "name": "",
+   "description": "Pocket knife",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "Xh88bTAAJyQ6pU0z",
+   "_key": "!tables.results!TkXOcwIayH5wlIas.Xh88bTAAJyQ6pU0z",
+   "type": "text",
+   "name": "",
+   "description": "The truncheon thing",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "97PTo8IeOSPuOa3V",
+   "_key": "!tables.results!TkXOcwIayH5wlIas.97PTo8IeOSPuOa3V",
+   "type": "text",
+   "name": "",
+   "description": "Eight-ball in a sock",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "xPYbd9e0fpBAp0Dq",
+   "_key": "!tables.results!TkXOcwIayH5wlIas.xPYbd9e0fpBAp0Dq",
+   "type": "text",
+   "name": "",
+   "description": "Shovel",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "UnMkxBoiz5pcI0YB",
+   "_key": "!tables.results!TkXOcwIayH5wlIas.UnMkxBoiz5pcI0YB",
+   "type": "text",
+   "name": "",
+   "description": "Crossbow",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "2H1w9LxCjhVi60iq",
+   "_key": "!tables.results!TkXOcwIayH5wlIas.2H1w9LxCjhVi60iq",
+   "type": "text",
+   "name": "",
+   "description": "Chainsaw",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false
+  }
+ ],
+ "replacement": true,
+ "displayRoll": true,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "_id": "mIT6LabNDnlREQ4J",
+ "_key": "!tables!mIT6LabNDnlREQ4J",
+ "name": "Breakdowns",
+ "formula": "1d4",
+ "description": "Rulebook p.59",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "results": [
+  {
+   "_id": "zE0Lf3igpnka41uM",
+   "_key": "!tables.results!mIT6LabNDnlREQ4J.zE0Lf3igpnka41uM",
+   "type": "text",
+   "name": "",
+   "description": "Roadside fix: no cost or test, d2 hours late.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "GKq1MAv35AeXMxbC",
+   "_key": "!tables.results!mIT6LabNDnlREQ4J.GKq1MAv35AeXMxbC",
+   "type": "text",
+   "name": "",
+   "description": "Blown tyre or small leak: no cost or test, d4 hours late.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "oKk6eGtkGJIZv1kb",
+   "_key": "!tables.results!mIT6LabNDnlREQ4J.oKk6eGtkGJIZv1kb",
+   "type": "text",
+   "name": "",
+   "description": "Tow job: £100 and d6 hours.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "hXJ8SvBCAbNwhasH",
+   "_key": "!tables.results!mIT6LabNDnlREQ4J.hXJ8SvBCAbNwhasH",
+   "type": "text",
+   "name": "",
+   "description": "Write-off: find new transport.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false
+  }
+ ],
+ "replacement": true,
+ "displayRoll": true,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "_id": "ggkvMae57o2Fdv7K",
+ "_key": "!tables!ggkvMae57o2Fdv7K",
+ "name": "The journey",
+ "formula": "1d8",
+ "description": "Rulebook p.58",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "results": [
+  {
+   "_id": "PMKGVMa8xaiHUcZf",
+   "_key": "!tables.results!ggkvMae57o2Fdv7K.PMKGVMa8xaiHUcZf",
+   "type": "text",
+   "name": "",
+   "description": "Breakdown: roll on the Breakdowns table.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "11n35jYhd2TTcg1o",
+   "_key": "!tables.results!ggkvMae57o2Fdv7K.11n35jYhd2TTcg1o",
+   "type": "text",
+   "name": "",
+   "description": "Pothole: driver tests DEFT DR12 or blowout, losing an hour.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "mjsNBqoKCL8HJpIK",
+   "_key": "!tables.results!ggkvMae57o2Fdv7K.mjsNBqoKCL8HJpIK",
+   "type": "text",
+   "name": "",
+   "description": "Jackers: d4 Petrolhed scavengers block the road.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "k9lFSH0lE9NdoHfU",
+   "_key": "!tables.results!ggkvMae57o2Fdv7K.k9lFSH0lE9NdoHfU",
+   "type": "text",
+   "name": "",
+   "description": "Easy rider: arrive fine, everyone heals d4 HP.",
+   "weight": 2,
+   "range": [
+    4,
+    5
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "FvIPh7IFE5elsW73",
+   "_key": "!tables.results!ggkvMae57o2Fdv7K.FvIPh7IFE5elsW73",
+   "type": "text",
+   "name": "",
+   "description": "Bad weather: driver tests STREETWISE DR14 or the trip takes twice as long.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "ibHymBZXEHkV2VAs",
+   "_key": "!tables.results!ggkvMae57o2Fdv7K.ibHymBZXEHkV2VAs",
+   "type": "text",
+   "name": "",
+   "description": "Random encounter with something hostile.",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "ftg5r7fdIrgj4rZh",
+   "_key": "!tables.results!ggkvMae57o2Fdv7K.ftg5r7fdIrgj4rZh",
+   "type": "text",
+   "name": "",
+   "description": "Roadkill: STREETWISE DR14 to find one item on the loot table.",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false
+  }
+ ],
+ "replacement": true,
+ "displayRoll": true,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "_id": "HpWcuyobKAbLHbGd",
+ "_key": "!tables!HpWcuyobKAbLHbGd",
+ "name": "Vocals: Quantum Fuckery",
+ "formula": "1d6",
+ "description": "Rulebook p.34–35",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "results": [
+  {
+   "_id": "dSudEnfEv9LYpmKv",
+   "_key": "!tables.results!HpWcuyobKAbLHbGd.dSudEnfEv9LYpmKv",
+   "type": "text",
+   "name": "",
+   "description": "The War Song",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "ApNG9yO4NB8anAn6",
+   "_key": "!tables.results!HpWcuyobKAbLHbGd.ApNG9yO4NB8anAn6",
+   "type": "text",
+   "name": "",
+   "description": "Crowd Surfer",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "CbTn1f7trgsKRFR8",
+   "_key": "!tables.results!HpWcuyobKAbLHbGd.CbTn1f7trgsKRFR8",
+   "type": "text",
+   "name": "",
+   "description": "Quantum Crown",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "frzGDfGsMjbGy65x",
+   "_key": "!tables.results!HpWcuyobKAbLHbGd.frzGDfGsMjbGy65x",
+   "type": "text",
+   "name": "",
+   "description": "Tattoo",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "UMFLwamNhALVFSM4",
+   "_key": "!tables.results!HpWcuyobKAbLHbGd.UMFLwamNhALVFSM4",
+   "type": "text",
+   "name": "",
+   "description": "Rust Throat",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "7MhZEPwrDFgB1AcK",
+   "_key": "!tables.results!HpWcuyobKAbLHbGd.7MhZEPwrDFgB1AcK",
+   "type": "text",
+   "name": "",
+   "description": "Feedback Collar",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false
+  }
+ ],
+ "replacement": true,
+ "displayRoll": true,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

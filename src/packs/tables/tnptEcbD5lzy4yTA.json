@@ -1,0 +1,68 @@
+{
+ "_id": "tnptEcbD5lzy4yTA",
+ "_key": "!tables!tnptEcbD5lzy4yTA",
+ "name": "How was the gig?",
+ "formula": "1d20",
+ "description": "Rulebook p.54",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "results": [
+  {
+   "_id": "NZ2Uc6la9qJdDioT",
+   "_key": "!tables.results!tnptEcbD5lzy4yTA.NZ2Uc6la9qJdDioT",
+   "type": "text",
+   "name": "",
+   "description": "Shit-show. Lose all band creativity points, no pay, no invite back.",
+   "weight": 7,
+   "range": [
+    1,
+    7
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "qG0FYbqbgwEHN2yn",
+   "_key": "!tables.results!tnptEcbD5lzy4yTA.qG0FYbqbgwEHN2yn",
+   "type": "text",
+   "name": "",
+   "description": "A fight breaks out. Nobody gets paid.",
+   "weight": 4,
+   "range": [
+    8,
+    11
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "anSoADcGkhZaKF26",
+   "_key": "!tables.results!tnptEcbD5lzy4yTA.anSoADcGkhZaKF26",
+   "type": "text",
+   "name": "",
+   "description": "Good gig: 1 creativity point each, d4 for the band, paid as promised.",
+   "weight": 3,
+   "range": [
+    12,
+    14
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "T3HyOTEgK0GBE5sh",
+   "_key": "!tables.results!tnptEcbD5lzy4yTA.T3HyOTEgK0GBE5sh",
+   "type": "text",
+   "name": "",
+   "description": "Epic gig: 2 each, d2+3 for the band, each paid an extra d20 £.",
+   "weight": 26,
+   "range": [
+    15,
+    40
+   ],
+   "drawn": false
+  }
+ ],
+ "replacement": true,
+ "displayRoll": true,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

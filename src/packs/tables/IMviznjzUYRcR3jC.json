@@ -1,0 +1,68 @@
+{
+ "_id": "IMviznjzUYRcR3jC",
+ "_key": "!tables!IMviznjzUYRcR3jC",
+ "name": "Broken (0 HP)",
+ "formula": "1d4",
+ "description": "Rulebook p.52",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "results": [
+  {
+   "_id": "KzUAigXyDONMCkAo",
+   "_key": "!tables.results!IMviznjzUYRcR3jC.KzUAigXyDONMCkAo",
+   "type": "text",
+   "name": "",
+   "description": "Out cold for d4 rounds, wake with d4 HP.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "WqefEHHgiINcJK0Q",
+   "_key": "!tables.results!IMviznjzUYRcR3jC.WqefEHHgiINcJK0Q",
+   "type": "text",
+   "name": "",
+   "description": "Roll d6: 1–5 a limb is broken or severed, 6 an eye is lost. Out d4 rounds, wake with d4 HP.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "mRfj8l9NmpwnDL1m",
+   "_key": "!tables.results!IMviznjzUYRcR3jC.mRfj8l9NmpwnDL1m",
+   "type": "text",
+   "name": "",
+   "description": "Haemorrhage: dead in d2 hours unless treated. All tests DR16.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "DteYGyQnzaOqq1m7",
+   "_key": "!tables.results!IMviznjzUYRcR3jC.DteYGyQnzaOqq1m7",
+   "type": "text",
+   "name": "",
+   "description": "Dead.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false
+  }
+ ],
+ "replacement": true,
+ "displayRoll": true,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "_id": "9tvRW0q8ZcrJ9OoK",
+ "_key": "!tables!9tvRW0q8ZcrJ9OoK",
+ "name": "DJ: Quantum Fuckery",
+ "formula": "1d6",
+ "description": "Rulebook p.46–47",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "results": [
+  {
+   "_id": "49OfsS3O7APee17C",
+   "_key": "!tables.results!9tvRW0q8ZcrJ9OoK.49OfsS3O7APee17C",
+   "type": "text",
+   "name": "",
+   "description": "Sampler",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "22wfStZwuSRiDlRQ",
+   "_key": "!tables.results!9tvRW0q8ZcrJ9OoK.22wfStZwuSRiDlRQ",
+   "type": "text",
+   "name": "",
+   "description": "Reverse Scratch",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "pdNoRlMYDIVY8sgp",
+   "_key": "!tables.results!9tvRW0q8ZcrJ9OoK.pdNoRlMYDIVY8sgp",
+   "type": "text",
+   "name": "",
+   "description": "Crossfader",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "Av3OgwHFa2j0s8Gn",
+   "_key": "!tables.results!9tvRW0q8ZcrJ9OoK.Av3OgwHFa2j0s8Gn",
+   "type": "text",
+   "name": "",
+   "description": "Beat Drop",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "t8VfkhLZiLbCVG9y",
+   "_key": "!tables.results!9tvRW0q8ZcrJ9OoK.t8VfkhLZiLbCVG9y",
+   "type": "text",
+   "name": "",
+   "description": "Record Skip",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "7F7RkPv2N7R0pcrz",
+   "_key": "!tables.results!9tvRW0q8ZcrJ9OoK.7F7RkPv2N7R0pcrz",
+   "type": "text",
+   "name": "",
+   "description": "Tempo Match",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false
+  }
+ ],
+ "replacement": true,
+ "displayRoll": true,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

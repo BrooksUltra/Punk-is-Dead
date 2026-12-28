@@ -1,0 +1,68 @@
+{
+ "_id": "1QudOyH5Q4WiRzvL",
+ "_key": "!tables!1QudOyH5Q4WiRzvL",
+ "name": "Guitar: Quantum Fuckery",
+ "formula": "1d4",
+ "description": "Rulebook p.36–37",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "results": [
+  {
+   "_id": "f1B2CJYsL1edd26u",
+   "_key": "!tables.results!1QudOyH5Q4WiRzvL.f1B2CJYsL1edd26u",
+   "type": "text",
+   "name": "",
+   "description": "Fret Wank",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "uwq1jRwjZr9EU98l",
+   "_key": "!tables.results!1QudOyH5Q4WiRzvL.uwq1jRwjZr9EU98l",
+   "type": "text",
+   "name": "",
+   "description": "Shredder",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "VyftcJu4BmBFdpUf",
+   "_key": "!tables.results!1QudOyH5Q4WiRzvL.VyftcJu4BmBFdpUf",
+   "type": "text",
+   "name": "",
+   "description": "Lucky Lick",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "WYxnJ3XgcJWgfDWR",
+   "_key": "!tables.results!1QudOyH5Q4WiRzvL.WYxnJ3XgcJWgfDWR",
+   "type": "text",
+   "name": "",
+   "description": "Power Chord",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false
+  }
+ ],
+ "replacement": true,
+ "displayRoll": true,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

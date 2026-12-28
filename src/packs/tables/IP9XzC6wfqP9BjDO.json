@@ -1,0 +1,107 @@
+{
+ "_id": "IP9XzC6wfqP9BjDO",
+ "_key": "!tables!IP9XzC6wfqP9BjDO",
+ "name": "Drums: Quantum Fuckery",
+ "formula": "1d7",
+ "description": "Rulebook p.38–39",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "results": [
+  {
+   "_id": "1juHDJZfFma1qrP6",
+   "_key": "!tables.results!IP9XzC6wfqP9BjDO.1juHDJZfFma1qrP6",
+   "type": "text",
+   "name": "",
+   "description": "Flam",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "r6iAyZ3Wo3ehkTI7",
+   "_key": "!tables.results!IP9XzC6wfqP9BjDO.r6iAyZ3Wo3ehkTI7",
+   "type": "text",
+   "name": "",
+   "description": "Ghost Note",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "ZRT9OsDkSbZpteTA",
+   "_key": "!tables.results!IP9XzC6wfqP9BjDO.ZRT9OsDkSbZpteTA",
+   "type": "text",
+   "name": "",
+   "description": "Paradiddle",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "TOT7PbhFcGdysk9t",
+   "_key": "!tables.results!IP9XzC6wfqP9BjDO.TOT7PbhFcGdysk9t",
+   "type": "text",
+   "name": "",
+   "description": "Rhythm of Life",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "pbAHMFkdD7hsTGBb",
+   "_key": "!tables.results!IP9XzC6wfqP9BjDO.pbAHMFkdD7hsTGBb",
+   "type": "text",
+   "name": "",
+   "description": "Synchronicity",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "UyVvDxZaz9i9PIv7",
+   "_key": "!tables.results!IP9XzC6wfqP9BjDO.UyVvDxZaz9i9PIv7",
+   "type": "text",
+   "name": "",
+   "description": "808",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "4JFSL8p4rnCdtc9e",
+   "_key": "!tables.results!IP9XzC6wfqP9BjDO.4JFSL8p4rnCdtc9e",
+   "type": "text",
+   "name": "",
+   "description": "More Cowbell",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false
+  }
+ ],
+ "replacement": true,
+ "displayRoll": true,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

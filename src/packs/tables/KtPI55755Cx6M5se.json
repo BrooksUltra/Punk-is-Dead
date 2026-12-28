@@ -1,0 +1,120 @@
+{
+ "_id": "KtPI55755Cx6M5se",
+ "_key": "!tables!KtPI55755Cx6M5se",
+ "name": "Weather",
+ "formula": "1d8",
+ "description": "Rulebook p.9",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "results": [
+  {
+   "_id": "C5AHjaBfx7KFR3kf",
+   "_key": "!tables.results!KtPI55755Cx6M5se.C5AHjaBfx7KFR3kf",
+   "type": "text",
+   "name": "",
+   "description": "Pissing it down (red rain)",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "rIiORUc7oym1csDF",
+   "_key": "!tables.results!KtPI55755Cx6M5se.rIiORUc7oym1csDF",
+   "type": "text",
+   "name": "",
+   "description": "Annoying drizzle",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "HYJ8axwQl0zcqTa6",
+   "_key": "!tables.results!KtPI55755Cx6M5se.HYJ8axwQl0zcqTa6",
+   "type": "text",
+   "name": "",
+   "description": "Strong winds",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "FzfnspZFlsfoRrQN",
+   "_key": "!tables.results!KtPI55755Cx6M5se.FzfnspZFlsfoRrQN",
+   "type": "text",
+   "name": "",
+   "description": "Clement",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "eCK4bUkntDLBnfwd",
+   "_key": "!tables.results!KtPI55755Cx6M5se.eCK4bUkntDLBnfwd",
+   "type": "text",
+   "name": "",
+   "description": "Dust storms (low visibility)",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "BWmAwSscQhreF5E5",
+   "_key": "!tables.results!KtPI55755Cx6M5se.BWmAwSscQhreF5E5",
+   "type": "text",
+   "name": "",
+   "description": "Humid and oppressive",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "SrqUJzx1oFc3bHuj",
+   "_key": "!tables.results!KtPI55755Cx6M5se.SrqUJzx1oFc3bHuj",
+   "type": "text",
+   "name": "",
+   "description": "Electric storm",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "8U572W5VVNiR3N43",
+   "_key": "!tables.results!KtPI55755Cx6M5se.8U572W5VVNiR3N43",
+   "type": "text",
+   "name": "",
+   "description": "Freak blizzard (roads blocked)",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false
+  }
+ ],
+ "replacement": true,
+ "displayRoll": true,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

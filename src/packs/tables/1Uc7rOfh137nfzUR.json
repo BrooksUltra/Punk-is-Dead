@@ -1,0 +1,276 @@
+{
+ "_id": "1Uc7rOfh137nfzUR",
+ "_key": "!tables!1Uc7rOfh137nfzUR",
+ "name": "Starting equipment",
+ "formula": "1d20",
+ "description": "Rulebook p.23",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "results": [
+  {
+   "_id": "V7dhO66GudSkdd1i",
+   "_key": "!tables.results!1Uc7rOfh137nfzUR.V7dhO66GudSkdd1i",
+   "type": "text",
+   "name": "",
+   "description": "Nothing at all",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "zYBgfFF7jxqpJpwy",
+   "_key": "!tables.results!1Uc7rOfh137nfzUR.zYBgfFF7jxqpJpwy",
+   "type": "text",
+   "name": "",
+   "description": "Audio cable",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "6AHUD2wSBAUD4eXr",
+   "_key": "!tables.results!1Uc7rOfh137nfzUR.6AHUD2wSBAUD4eXr",
+   "type": "text",
+   "name": "",
+   "description": "Wind-up torch",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "ikHLYRXCVvuIhAQ5",
+   "_key": "!tables.results!1Uc7rOfh137nfzUR.ikHLYRXCVvuIhAQ5",
+   "type": "text",
+   "name": "",
+   "description": "Lock picks",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "puMkE1ASlZwShMNJ",
+   "_key": "!tables.results!1Uc7rOfh137nfzUR.puMkE1ASlZwShMNJ",
+   "type": "text",
+   "name": "",
+   "description": "Steel comb",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "z72VAdoa8nFFCFsn",
+   "_key": "!tables.results!1Uc7rOfh137nfzUR.z72VAdoa8nFFCFsn",
+   "type": "text",
+   "name": "",
+   "description": "A handful of pills",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "VKBiTCc0rOGoafx4",
+   "_key": "!tables.results!1Uc7rOfh137nfzUR.VKBiTCc0rOGoafx4",
+   "type": "text",
+   "name": "",
+   "description": "Pet mouse",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "4gKMmFgHoJO1gP5d",
+   "_key": "!tables.results!1Uc7rOfh137nfzUR.4gKMmFgHoJO1gP5d",
+   "type": "text",
+   "name": "",
+   "description": "Hammer and nails",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "6Vahyvn5ZoRUoJYa",
+   "_key": "!tables.results!1Uc7rOfh137nfzUR.6Vahyvn5ZoRUoJYa",
+   "type": "text",
+   "name": "",
+   "description": "Wind-up radio",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "Eez9FsNsCPaSlaDz",
+   "_key": "!tables.results!1Uc7rOfh137nfzUR.Eez9FsNsCPaSlaDz",
+   "type": "text",
+   "name": "",
+   "description": "Makeshift shield",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "ib700dzezGsPDKSZ",
+   "_key": "!tables.results!1Uc7rOfh137nfzUR.ib700dzezGsPDKSZ",
+   "type": "text",
+   "name": "",
+   "description": "Aftershave or perfume",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "d7CWRCeTxm6BUsQB",
+   "_key": "!tables.results!1Uc7rOfh137nfzUR.d7CWRCeTxm6BUsQB",
+   "type": "text",
+   "name": "",
+   "description": "Cigarettes and a lighter",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "NV8tqtmYhX3P5X9M",
+   "_key": "!tables.results!1Uc7rOfh137nfzUR.NV8tqtmYhX3P5X9M",
+   "type": "text",
+   "name": "",
+   "description": "Bear trap",
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "A62PDuDkxDdwzLXF",
+   "_key": "!tables.results!1Uc7rOfh137nfzUR.A62PDuDkxDdwzLXF",
+   "type": "text",
+   "name": "",
+   "description": "Chalk or pens",
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "iEDXsHTdEipPSLUB",
+   "_key": "!tables.results!1Uc7rOfh137nfzUR.iEDXsHTdEipPSLUB",
+   "type": "text",
+   "name": "",
+   "description": "Face mask",
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "kQfAJApEfB51z7Cy",
+   "_key": "!tables.results!1Uc7rOfh137nfzUR.kQfAJApEfB51z7Cy",
+   "type": "text",
+   "name": "",
+   "description": "Tent",
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "dCELQeuv4iMxBa9M",
+   "_key": "!tables.results!1Uc7rOfh137nfzUR.dCELQeuv4iMxBa9M",
+   "type": "text",
+   "name": "",
+   "description": "Flare gun and flares",
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "2yMKmnNTING6ImCx",
+   "_key": "!tables.results!1Uc7rOfh137nfzUR.2yMKmnNTING6ImCx",
+   "type": "text",
+   "name": "",
+   "description": "Pet dog",
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "S8OHOsiW3a8jeBL2",
+   "_key": "!tables.results!1Uc7rOfh137nfzUR.S8OHOsiW3a8jeBL2",
+   "type": "text",
+   "name": "",
+   "description": "Boombox",
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "8ReS6C65F3WcB5kf",
+   "_key": "!tables.results!1Uc7rOfh137nfzUR.8ReS6C65F3WcB5kf",
+   "type": "text",
+   "name": "",
+   "description": "Deck of playing cards",
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false
+  }
+ ],
+ "replacement": true,
+ "displayRoll": true,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "_id": "GDdHys2km0LhFfQb",
+ "_key": "!tables!GDdHys2km0LhFfQb",
+ "name": "Breaker: Quantum Fuckery",
+ "formula": "1d6",
+ "description": "Rulebook p.48–49",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "results": [
+  {
+   "_id": "hO6QB4VbVZbZbYSm",
+   "_key": "!tables.results!GDdHys2km0LhFfQb.hO6QB4VbVZbZbYSm",
+   "type": "text",
+   "name": "",
+   "description": "Windmill",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "noEL7IbV3o0OatYE",
+   "_key": "!tables.results!GDdHys2km0LhFfQb.noEL7IbV3o0OatYE",
+   "type": "text",
+   "name": "",
+   "description": "Go Downs",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "kfx9tEoFfctAfYbD",
+   "_key": "!tables.results!GDdHys2km0LhFfQb.kfx9tEoFfctAfYbD",
+   "type": "text",
+   "name": "",
+   "description": "Snake",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "PfsLqJvYVdUsbnGq",
+   "_key": "!tables.results!GDdHys2km0LhFfQb.PfsLqJvYVdUsbnGq",
+   "type": "text",
+   "name": "",
+   "description": "Freeze",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "RxiC54s7XdpBgUPA",
+   "_key": "!tables.results!GDdHys2km0LhFfQb.RxiC54s7XdpBgUPA",
+   "type": "text",
+   "name": "",
+   "description": "Power Move",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "i0t1HMkCyacnzdUY",
+   "_key": "!tables.results!GDdHys2km0LhFfQb.i0t1HMkCyacnzdUY",
+   "type": "text",
+   "name": "",
+   "description": "Backflip",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false
+  }
+ ],
+ "replacement": true,
+ "displayRoll": true,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

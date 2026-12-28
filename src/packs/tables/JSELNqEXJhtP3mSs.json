@@ -1,0 +1,94 @@
+{
+ "_id": "JSELNqEXJhtP3mSs",
+ "_key": "!tables!JSELNqEXJhtP3mSs",
+ "name": "Emcee: Quantum Fuckery",
+ "formula": "1d6",
+ "description": "Rulebook p.44–45",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "results": [
+  {
+   "_id": "SDIpWANbzripA5o3",
+   "_key": "!tables.results!JSELNqEXJhtP3mSs.SDIpWANbzripA5o3",
+   "type": "text",
+   "name": "",
+   "description": "Buffalo Stance",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "H6JM1n1ywFCtGEOy",
+   "_key": "!tables.results!JSELNqEXJhtP3mSs.H6JM1n1ywFCtGEOy",
+   "type": "text",
+   "name": "",
+   "description": "Mind Over Matter",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "ALfDWJqERo6zaGbA",
+   "_key": "!tables.results!JSELNqEXJhtP3mSs.ALfDWJqERo6zaGbA",
+   "type": "text",
+   "name": "",
+   "description": "The Message",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "bzyClBMQDF7M2DG9",
+   "_key": "!tables.results!JSELNqEXJhtP3mSs.bzyClBMQDF7M2DG9",
+   "type": "text",
+   "name": "",
+   "description": "Push It",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "RGmRsTYinlQlRBpB",
+   "_key": "!tables.results!JSELNqEXJhtP3mSs.RGmRsTYinlQlRBpB",
+   "type": "text",
+   "name": "",
+   "description": "Paid in Full",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "qfvqT9hpVljY4Fk2",
+   "_key": "!tables.results!JSELNqEXJhtP3mSs.qfvqT9hpVljY4Fk2",
+   "type": "text",
+   "name": "",
+   "description": "Shut 'Em Down",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false
+  }
+ ],
+ "replacement": true,
+ "displayRoll": true,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

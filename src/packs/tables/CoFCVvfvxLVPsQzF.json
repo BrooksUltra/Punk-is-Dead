@@ -1,0 +1,68 @@
+{
+ "_id": "CoFCVvfvxLVPsQzF",
+ "_key": "!tables!CoFCVvfvxLVPsQzF",
+ "name": "Guitar: Speciality",
+ "formula": "1d4",
+ "description": "Rulebook p.36",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "results": [
+  {
+   "_id": "CGYUi3Un2K8wqrFB",
+   "_key": "!tables.results!CoFCVvfvxLVPsQzF.CGYUi3Un2K8wqrFB",
+   "type": "text",
+   "name": "",
+   "description": "Bassist",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "m3tFGBYcJa8Vnpcx",
+   "_key": "!tables.results!CoFCVvfvxLVPsQzF.m3tFGBYcJa8Vnpcx",
+   "type": "text",
+   "name": "",
+   "description": "Lead",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "aM5luBRoDVjHFc31",
+   "_key": "!tables.results!CoFCVvfvxLVPsQzF.aM5luBRoDVjHFc31",
+   "type": "text",
+   "name": "",
+   "description": "Rhythm",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "k4Mr7iagCa14U6qA",
+   "_key": "!tables.results!CoFCVvfvxLVPsQzF.k4Mr7iagCa14U6qA",
+   "type": "text",
+   "name": "",
+   "description": "Guitar & Vocals",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false
+  }
+ ],
+ "replacement": true,
+ "displayRoll": true,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

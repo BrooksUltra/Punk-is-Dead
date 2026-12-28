@@ -1,0 +1,107 @@
+{
+ "_id": "81iYCT8E2d3sfIMs",
+ "_key": "!tables!81iYCT8E2d3sfIMs",
+ "name": "Emergency broadcasts",
+ "formula": "1d7",
+ "description": "Rulebook p.18",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "results": [
+  {
+   "_id": "0KiywUcGli3U4LAB",
+   "_key": "!tables.results!81iYCT8E2d3sfIMs.0KiywUcGli3U4LAB",
+   "type": "text",
+   "name": "",
+   "description": "Battle Come Down: the old King has risen and the mist spreads east.",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "fM9NigErOMzTWB7E",
+   "_key": "!tables.results!81iYCT8E2d3sfIMs.fM9NigErOMzTWB7E",
+   "type": "text",
+   "name": "",
+   "description": "The Wheat Is Growing Thin: blight in the Fern Jungle, crops fail.",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "R2GcPOVHaaLeIAPx",
+   "_key": "!tables.results!81iYCT8E2d3sfIMs.R2GcPOVHaaLeIAPx",
+   "type": "text",
+   "name": "",
+   "description": "The Ice Age Is Coming: the sun recedes, blizzards everywhere.",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "K9zsoFpg399Qvn2R",
+   "_key": "!tables.results!81iYCT8E2d3sfIMs.K9zsoFpg399Qvn2R",
+   "type": "text",
+   "name": "",
+   "description": "Engines Stop Running: everything mechanical and electrical dies.",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "TIaO4OyaEPmhJCwQ",
+   "_key": "!tables.results!81iYCT8E2d3sfIMs.TIaO4OyaEPmhJCwQ",
+   "type": "text",
+   "name": "",
+   "description": "The Zombies of Death: the First Wave rise and are conscripted.",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "CSzUhW1SPN0ScEdb",
+   "_key": "!tables.results!81iYCT8E2d3sfIMs.CSzUhW1SPN0ScEdb",
+   "type": "text",
+   "name": "",
+   "description": "Meltdown Expected: a black orb appears and the ice melts.",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "JL44GIyuuKDMh0s8",
+   "_key": "!tables.results!81iYCT8E2d3sfIMs.JL44GIyuuKDMh0s8",
+   "type": "text",
+   "name": "",
+   "description": "The Sun Is Zooming In: the end. All is lost.",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false
+  }
+ ],
+ "replacement": true,
+ "displayRoll": true,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

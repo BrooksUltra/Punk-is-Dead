@@ -1,0 +1,484 @@
+{
+ "_id": "i89koXiNAP1i93AN",
+ "_key": "!tables!i89koXiNAP1i93AN",
+ "name": "Loot or shopping (d66)",
+ "formula": "(1d6*10)+1d6",
+ "description": "Rulebook p.76",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "results": [
+  {
+   "_id": "ruU04kfQ1T0RPYuj",
+   "_key": "!tables.results!i89koXiNAP1i93AN.ruU04kfQ1T0RPYuj",
+   "type": "text",
+   "name": "",
+   "description": "Half a pack of cigarettes (£4)",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "mFYyGCui8E6ex9N5",
+   "_key": "!tables.results!i89koXiNAP1i93AN.mFYyGCui8E6ex9N5",
+   "type": "text",
+   "name": "",
+   "description": "Barbed whip (d4) (£8)",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "yRyf3ra0BAeseCHc",
+   "_key": "!tables.results!i89koXiNAP1i93AN.yRyf3ra0BAeseCHc",
+   "type": "text",
+   "name": "",
+   "description": "Latex suit (£30)",
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "OMjKUCNp4uA5T4kr",
+   "_key": "!tables.results!i89koXiNAP1i93AN.OMjKUCNp4uA5T4kr",
+   "type": "text",
+   "name": "",
+   "description": "Drumsticks or brushes (£5)",
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "yX6C0iR672w2mfzx",
+   "_key": "!tables.results!i89koXiNAP1i93AN.yX6C0iR672w2mfzx",
+   "type": "text",
+   "name": "",
+   "description": "Amp (£60)",
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "4kfjQ9SX8Q5hoJXr",
+   "_key": "!tables.results!i89koXiNAP1i93AN.4kfjQ9SX8Q5hoJXr",
+   "type": "text",
+   "name": "",
+   "description": "Face paint (£3)",
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "FSzLfn7Zhli4g7O5",
+   "_key": "!tables.results!i89koXiNAP1i93AN.FSzLfn7Zhli4g7O5",
+   "type": "text",
+   "name": "",
+   "description": "Headphones (£15)",
+   "weight": 1,
+   "range": [
+    21,
+    21
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "8s1BPgLnVlpNQRPM",
+   "_key": "!tables.results!i89koXiNAP1i93AN.8s1BPgLnVlpNQRPM",
+   "type": "text",
+   "name": "",
+   "description": "Gas mask (£30)",
+   "weight": 1,
+   "range": [
+    22,
+    22
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "fnCrabqfLIQ0aOlV",
+   "_key": "!tables.results!i89koXiNAP1i93AN.fnCrabqfLIQ0aOlV",
+   "type": "text",
+   "name": "",
+   "description": "Megaphone (£9)",
+   "weight": 1,
+   "range": [
+    23,
+    23
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "XnZX4naksZ4T92uF",
+   "_key": "!tables.results!i89koXiNAP1i93AN.XnZX4naksZ4T92uF",
+   "type": "text",
+   "name": "",
+   "description": "Hipflask of moonshine (£5)",
+   "weight": 1,
+   "range": [
+    24,
+    24
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "yDjlymzFdcjoZyrh",
+   "_key": "!tables.results!i89koXiNAP1i93AN.yDjlymzFdcjoZyrh",
+   "type": "text",
+   "name": "",
+   "description": "Box of matches (£1)",
+   "weight": 1,
+   "range": [
+    25,
+    25
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "lEmaS3CIfPJTZ5oi",
+   "_key": "!tables.results!i89koXiNAP1i93AN.lEmaS3CIfPJTZ5oi",
+   "type": "text",
+   "name": "",
+   "description": "A gold tooth (£20)",
+   "weight": 1,
+   "range": [
+    26,
+    26
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "Tt7YZOASdkpNni7N",
+   "_key": "!tables.results!i89koXiNAP1i93AN.Tt7YZOASdkpNni7N",
+   "type": "text",
+   "name": "",
+   "description": "Meat cleaver (d6) (£20)",
+   "weight": 1,
+   "range": [
+    31,
+    31
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "1G9z371KTc3GW83j",
+   "_key": "!tables.results!i89koXiNAP1i93AN.1G9z371KTc3GW83j",
+   "type": "text",
+   "name": "",
+   "description": "Marker pen (£1)",
+   "weight": 1,
+   "range": [
+    32,
+    32
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "EbqK8J5mNEGYwFXP",
+   "_key": "!tables.results!i89koXiNAP1i93AN.EbqK8J5mNEGYwFXP",
+   "type": "text",
+   "name": "",
+   "description": "Rabbit's foot on a fake silver chain (£1)",
+   "weight": 1,
+   "range": [
+    33,
+    33
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "jwV9NIpi8JVTQa0N",
+   "_key": "!tables.results!i89koXiNAP1i93AN.jwV9NIpi8JVTQa0N",
+   "type": "text",
+   "name": "",
+   "description": "Backpack (£12)",
+   "weight": 1,
+   "range": [
+    34,
+    34
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "xMa4EeFEdR78YMrc",
+   "_key": "!tables.results!i89koXiNAP1i93AN.xMa4EeFEdR78YMrc",
+   "type": "text",
+   "name": "",
+   "description": "Guitar strings (£5)",
+   "weight": 1,
+   "range": [
+    35,
+    35
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "pPuonQzK4r9JX7B6",
+   "_key": "!tables.results!i89koXiNAP1i93AN.pPuonQzK4r9JX7B6",
+   "type": "text",
+   "name": "",
+   "description": "3 feet of rope (£10)",
+   "weight": 1,
+   "range": [
+    36,
+    36
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "TSw42dehNaoD3IpK",
+   "_key": "!tables.results!i89koXiNAP1i93AN.TSw42dehNaoD3IpK",
+   "type": "text",
+   "name": "",
+   "description": "Face paint or makeup (£5)",
+   "weight": 1,
+   "range": [
+    41,
+    41
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "yW2lx5qFHprlyJlQ",
+   "_key": "!tables.results!i89koXiNAP1i93AN.yW2lx5qFHprlyJlQ",
+   "type": "text",
+   "name": "",
+   "description": "Boom box (£100)",
+   "weight": 1,
+   "range": [
+    42,
+    42
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "2iDtekLmQV7dmO12",
+   "_key": "!tables.results!i89koXiNAP1i93AN.2iDtekLmQV7dmO12",
+   "type": "text",
+   "name": "",
+   "description": "C45 cassette (£3)",
+   "weight": 1,
+   "range": [
+    43,
+    43
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "FZCReuvkBfd91Xhk",
+   "_key": "!tables.results!i89koXiNAP1i93AN.FZCReuvkBfd91Xhk",
+   "type": "text",
+   "name": "",
+   "description": "One day's rations (£4)",
+   "weight": 1,
+   "range": [
+    44,
+    44
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "T9ZzQoSzEWL71qvR",
+   "_key": "!tables.results!i89koXiNAP1i93AN.T9ZzQoSzEWL71qvR",
+   "type": "text",
+   "name": "",
+   "description": "Rusty metal spike (d4) (£4)",
+   "weight": 1,
+   "range": [
+    45,
+    45
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "U1pPqeQ1w8JtEgEG",
+   "_key": "!tables.results!i89koXiNAP1i93AN.U1pPqeQ1w8JtEgEG",
+   "type": "text",
+   "name": "",
+   "description": "Small unlabelled bottle of d6 pills (£4)",
+   "weight": 1,
+   "range": [
+    46,
+    46
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "q8VdZA9UgbmJs4ew",
+   "_key": "!tables.results!i89koXiNAP1i93AN.q8VdZA9UgbmJs4ew",
+   "type": "text",
+   "name": "",
+   "description": "Ocarina (£6)",
+   "weight": 1,
+   "range": [
+    51,
+    51
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "XX4GGNKbDHhdqcZd",
+   "_key": "!tables.results!i89koXiNAP1i93AN.XX4GGNKbDHhdqcZd",
+   "type": "text",
+   "name": "",
+   "description": "Handcuffs with one key (£5)",
+   "weight": 1,
+   "range": [
+    52,
+    52
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "muGP7e0WtRdiuUkd",
+   "_key": "!tables.results!i89koXiNAP1i93AN.muGP7e0WtRdiuUkd",
+   "type": "text",
+   "name": "",
+   "description": "A creepy figurine (£3)",
+   "weight": 1,
+   "range": [
+    53,
+    53
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "9AvSmKMIVhACmqMf",
+   "_key": "!tables.results!i89koXiNAP1i93AN.9AvSmKMIVhACmqMf",
+   "type": "text",
+   "name": "",
+   "description": "A pet mouse (£2)",
+   "weight": 1,
+   "range": [
+    54,
+    54
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "xz2OvOLiHREmLajk",
+   "_key": "!tables.results!i89koXiNAP1i93AN.xz2OvOLiHREmLajk",
+   "type": "text",
+   "name": "",
+   "description": "d2 cyanide pills (£10)",
+   "weight": 1,
+   "range": [
+    55,
+    55
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "6ie9yyfDnSWCkOvK",
+   "_key": "!tables.results!i89koXiNAP1i93AN.6ie9yyfDnSWCkOvK",
+   "type": "text",
+   "name": "",
+   "description": "Band T-shirt (£1)",
+   "weight": 1,
+   "range": [
+    56,
+    56
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "LzYhWYOrOl8RNSMw",
+   "_key": "!tables.results!i89koXiNAP1i93AN.LzYhWYOrOl8RNSMw",
+   "type": "text",
+   "name": "",
+   "description": "Bag of electrical components (£5)",
+   "weight": 1,
+   "range": [
+    61,
+    61
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "0DVPqF1XO6RDZmXH",
+   "_key": "!tables.results!i89koXiNAP1i93AN.0DVPqF1XO6RDZmXH",
+   "type": "text",
+   "name": "",
+   "description": "Pair of walkie talkies (£30)",
+   "weight": 1,
+   "range": [
+    62,
+    62
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "0p0TAPARoe6W91DN",
+   "_key": "!tables.results!i89koXiNAP1i93AN.0p0TAPARoe6W91DN",
+   "type": "text",
+   "name": "",
+   "description": "Portable cassette player (£20)",
+   "weight": 1,
+   "range": [
+    63,
+    63
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "peCHUgfkALPtafa9",
+   "_key": "!tables.results!i89koXiNAP1i93AN.peCHUgfkALPtafa9",
+   "type": "text",
+   "name": "",
+   "description": "Two loaded dice (£5)",
+   "weight": 1,
+   "range": [
+    64,
+    64
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "foqIOGnCXRlDjqc6",
+   "_key": "!tables.results!i89koXiNAP1i93AN.foqIOGnCXRlDjqc6",
+   "type": "text",
+   "name": "",
+   "description": "2 bloody LCV fangs in toilet roll (£50)",
+   "weight": 1,
+   "range": [
+    65,
+    65
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "XHCrdvCqix6GXlgC",
+   "_key": "!tables.results!i89koXiNAP1i93AN.XHCrdvCqix6GXlgC",
+   "type": "text",
+   "name": "",
+   "description": "Medical kit (4 uses, heals d6) (£12)",
+   "weight": 1,
+   "range": [
+    66,
+    66
+   ],
+   "drawn": false
+  }
+ ],
+ "replacement": true,
+ "displayRoll": true,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

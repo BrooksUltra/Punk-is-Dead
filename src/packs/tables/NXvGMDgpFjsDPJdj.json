@@ -1,0 +1,94 @@
+{
+ "_id": "NXvGMDgpFjsDPJdj",
+ "_key": "!tables!NXvGMDgpFjsDPJdj",
+ "name": "Keys: Quantum Fuckery",
+ "formula": "1d6",
+ "description": "Rulebook p.40–41",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "results": [
+  {
+   "_id": "G27WU2I7Yr3u2lWV",
+   "_key": "!tables.results!NXvGMDgpFjsDPJdj.G27WU2I7Yr3u2lWV",
+   "type": "text",
+   "name": "",
+   "description": "Mark's Keyboard Repair",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "YeDNbgEgFOCNBzjk",
+   "_key": "!tables.results!NXvGMDgpFjsDPJdj.YeDNbgEgFOCNBzjk",
+   "type": "text",
+   "name": "",
+   "description": "Sight Reading",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "tjFYGa5xgOILYFJl",
+   "_key": "!tables.results!NXvGMDgpFjsDPJdj.tjFYGa5xgOILYFJl",
+   "type": "text",
+   "name": "",
+   "description": "Discordant Demo",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "jqtx7HJpBBs4SDiK",
+   "_key": "!tables.results!NXvGMDgpFjsDPJdj.jqtx7HJpBBs4SDiK",
+   "type": "text",
+   "name": "",
+   "description": "Distortion Aura",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "tocW9zQuJ7BejvuX",
+   "_key": "!tables.results!NXvGMDgpFjsDPJdj.tocW9zQuJ7BejvuX",
+   "type": "text",
+   "name": "",
+   "description": "Calming Concerto",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false
+  },
+  {
+   "_id": "vBC8egoEubwCtQ3w",
+   "_key": "!tables.results!NXvGMDgpFjsDPJdj.vBC8egoEubwCtQ3w",
+   "type": "text",
+   "name": "",
+   "description": "Arpeggio",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false
+  }
+ ],
+ "replacement": true,
+ "displayRoll": true,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}
