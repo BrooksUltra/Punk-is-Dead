@@ -1,0 +1,26 @@
+{
+ "_id": "1VoiVFY503gcnGDy",
+ "_key": "!items!1VoiVFY503gcnGDy",
+ "name": "Quantum Crown",
+ "type": "fuckery",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "system": {
+  "description": "<p>On a success you teleport anywhere you can see. Every attempt adds +1 DR to STREETWISE until you sleep.</p><p><em>Rulebook p.34–35</em></p>",
+  "role": "Vocals",
+  "category": "quantum",
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": ""
+  },
+  "test": {
+   "ability": "streetwise",
+   "dr": 15
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "_id": "j48a9GFDDq6rQ9AY",
+ "_key": "!items!j48a9GFDDq6rQ9AY",
+ "name": "The War Song",
+ "type": "fuckery",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "system": {
+  "description": "<p>Your scream fires up the band: nearby mates get +2 on their next d4 tests.</p><p><em>Rulebook p.34–35</em></p>",
+  "role": "Vocals",
+  "category": "quantum",
+  "uses": {
+   "value": 2,
+   "max": 2,
+   "per": "session"
+  },
+  "test": {
+   "ability": "",
+   "dr": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

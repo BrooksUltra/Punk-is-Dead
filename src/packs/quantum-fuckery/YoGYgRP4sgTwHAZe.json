@@ -1,0 +1,26 @@
+{
+ "_id": "YoGYgRP4sgTwHAZe",
+ "_key": "!items!YoGYgRP4sgTwHAZe",
+ "name": "Buffalo Stance",
+ "type": "fuckery",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "system": {
+  "description": "<p>First time you meet a creature with morale, it must test morale every combat round.</p><p><em>Rulebook p.44–45</em></p>",
+  "role": "Emcee",
+  "category": "quantum",
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": ""
+  },
+  "test": {
+   "ability": "",
+   "dr": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

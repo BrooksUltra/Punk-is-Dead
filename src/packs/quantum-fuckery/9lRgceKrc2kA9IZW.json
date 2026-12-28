@@ -1,0 +1,26 @@
+{
+ "_id": "9lRgceKrc2kA9IZW",
+ "_key": "!items!9lRgceKrc2kA9IZW",
+ "name": "Power Chord",
+ "type": "fuckery",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "system": {
+  "description": "<p>On a success everyone within 30 ft is shoved 10 ft away.</p><p><em>Rulebook p.36–37</em></p>",
+  "role": "Guitar",
+  "category": "quantum",
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": ""
+  },
+  "test": {
+   "ability": "nngh",
+   "dr": 12
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

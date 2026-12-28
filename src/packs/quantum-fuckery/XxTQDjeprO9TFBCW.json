@@ -1,0 +1,26 @@
+{
+ "_id": "XxTQDjeprO9TFBCW",
+ "_key": "!items!XxTQDjeprO9TFBCW",
+ "name": "Freeze",
+ "type": "fuckery",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "system": {
+  "description": "<p>Stay still and you're invisible for up to d6 minutes, until you move.</p><p><em>Rulebook p.48–49</em></p>",
+  "role": "Breaker",
+  "category": "quantum",
+  "uses": {
+   "value": 2,
+   "max": 2,
+   "per": "day"
+  },
+  "test": {
+   "ability": "",
+   "dr": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

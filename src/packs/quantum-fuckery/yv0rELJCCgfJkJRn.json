@@ -1,0 +1,26 @@
+{
+ "_id": "yv0rELJCCgfJkJRn",
+ "_key": "!items!yv0rELJCCgfJkJRn",
+ "name": "Discordant Demo",
+ "type": "fuckery",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "system": {
+  "description": "<p>Everyone in earshot gets brain fuzz for d4 minutes: all their tests are DR+2.</p><p><em>Rulebook p.40–41</em></p>",
+  "role": "Keys",
+  "category": "quantum",
+  "uses": {
+   "value": 2,
+   "max": 2,
+   "per": "day"
+  },
+  "test": {
+   "ability": "",
+   "dr": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "_id": "ty1aNLT5U4iDILZp",
+ "_key": "!items!ty1aNLT5U4iDILZp",
+ "name": "Record Skip",
+ "type": "fuckery",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "system": {
+  "description": "<p>Make an opponent miss their turn.</p><p><em>Rulebook p.46–47</em></p>",
+  "role": "DJ",
+  "category": "quantum",
+  "uses": {
+   "value": 2,
+   "max": 2,
+   "per": "day"
+  },
+  "test": {
+   "ability": "",
+   "dr": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

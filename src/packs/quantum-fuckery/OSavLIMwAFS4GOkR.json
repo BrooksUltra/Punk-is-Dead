@@ -1,0 +1,26 @@
+{
+ "_id": "OSavLIMwAFS4GOkR",
+ "_key": "!items!OSavLIMwAFS4GOkR",
+ "name": "Ghost Note",
+ "type": "fuckery",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "system": {
+  "description": "<p>Make a sound seem to come from somewhere else.</p><p><em>Rulebook p.38–39</em></p>",
+  "role": "Drums",
+  "category": "quantum",
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": ""
+  },
+  "test": {
+   "ability": "",
+   "dr": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

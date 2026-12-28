@@ -1,0 +1,26 @@
+{
+ "_id": "05FJA6wGfut4Ndop",
+ "_key": "!items!05FJA6wGfut4Ndop",
+ "name": "Crowd Surfer",
+ "type": "fuckery",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "system": {
+  "description": "<p>Dive into two or more close enemies and attack each once. Not usable if already at close range.</p><p><em>Rulebook p.34–35</em></p>",
+  "role": "Vocals",
+  "category": "quantum",
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": ""
+  },
+  "test": {
+   "ability": "",
+   "dr": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

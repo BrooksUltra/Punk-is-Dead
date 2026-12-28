@@ -1,0 +1,26 @@
+{
+ "_id": "rnnqfmHTPgGKiw5e",
+ "_key": "!items!rnnqfmHTPgGKiw5e",
+ "name": "Beat Drop",
+ "type": "fuckery",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "system": {
+  "description": "<p>Each band member's next test is DR-4.</p><p><em>Rulebook p.46–47</em></p>",
+  "role": "DJ",
+  "category": "quantum",
+  "uses": {
+   "value": 2,
+   "max": 2,
+   "per": "day"
+  },
+  "test": {
+   "ability": "",
+   "dr": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

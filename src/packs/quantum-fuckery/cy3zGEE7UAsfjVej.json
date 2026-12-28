@@ -1,0 +1,26 @@
+{
+ "_id": "cy3zGEE7UAsfjVej",
+ "_key": "!items!cy3zGEE7UAsfjVej",
+ "name": "Sampler",
+ "type": "fuckery",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "system": {
+  "description": "<p>Mimic any creature you've heard.</p><p><em>Rulebook p.46–47</em></p>",
+  "role": "DJ",
+  "category": "quantum",
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": ""
+  },
+  "test": {
+   "ability": "",
+   "dr": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

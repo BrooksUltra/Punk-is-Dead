@@ -1,0 +1,26 @@
+{
+ "_id": "ew5A6WneTHntk4AM",
+ "_key": "!items!ew5A6WneTHntk4AM",
+ "name": "Rhythm",
+ "type": "fuckery",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "system": {
+  "description": "<p>Strum to pacify one creature.</p><p><em>Rulebook p.36</em></p>",
+  "role": "Guitar",
+  "category": "speciality",
+  "uses": {
+   "value": 2,
+   "max": 2,
+   "per": "day"
+  },
+  "test": {
+   "ability": "presence",
+   "dr": 12
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "_id": "ekBeWX991FULwioX",
+ "_key": "!items!ekBeWX991FULwioX",
+ "name": "Crossfader",
+ "type": "fuckery",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "system": {
+  "description": "<p>Fade out and reappear anywhere within 50 ft.</p><p><em>Rulebook p.46–47</em></p>",
+  "role": "DJ",
+  "category": "quantum",
+  "uses": {
+   "value": 2,
+   "max": 2,
+   "per": "day"
+  },
+  "test": {
+   "ability": "",
+   "dr": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "_id": "zO61DM0H6chFHB4k",
+ "_key": "!items!zO61DM0H6chFHB4k",
+ "name": "Lucky Lick",
+ "type": "fuckery",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "system": {
+  "description": "<p>A short ditty: one ally may reroll a roll, or one enemy must.</p><p><em>Rulebook p.36–37</em></p>",
+  "role": "Guitar",
+  "category": "quantum",
+  "uses": {
+   "value": 2,
+   "max": 2,
+   "per": "day"
+  },
+  "test": {
+   "ability": "",
+   "dr": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

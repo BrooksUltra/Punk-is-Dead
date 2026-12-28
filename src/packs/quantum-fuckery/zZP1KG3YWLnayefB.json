@@ -1,0 +1,26 @@
+{
+ "_id": "zZP1KG3YWLnayefB",
+ "_key": "!items!zZP1KG3YWLnayefB",
+ "name": "The Message",
+ "type": "fuckery",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "system": {
+  "description": "<p>Advice that lowers a band member's next test DR by 4.</p><p><em>Rulebook p.44–45</em></p>",
+  "role": "Emcee",
+  "category": "quantum",
+  "uses": {
+   "value": 2,
+   "max": 2,
+   "per": "day"
+  },
+  "test": {
+   "ability": "",
+   "dr": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

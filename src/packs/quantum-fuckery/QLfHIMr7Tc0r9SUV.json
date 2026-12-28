@@ -1,0 +1,26 @@
+{
+ "_id": "QLfHIMr7Tc0r9SUV",
+ "_key": "!items!QLfHIMr7Tc0r9SUV",
+ "name": "Feedback Collar",
+ "type": "fuckery",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "system": {
+  "description": "<p>Knocks out electronics within 30 ft for d4 rounds.</p><p><em>Rulebook p.34–35</em></p>",
+  "role": "Vocals",
+  "category": "quantum",
+  "uses": {
+   "value": 1,
+   "max": 1,
+   "per": "day"
+  },
+  "test": {
+   "ability": "",
+   "dr": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

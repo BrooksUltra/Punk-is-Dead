@@ -1,0 +1,26 @@
+{
+ "_id": "2UKGnHO84jPYl9Rs",
+ "_key": "!items!2UKGnHO84jPYl9Rs",
+ "name": "Shredder",
+ "type": "fuckery",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "system": {
+  "description": "<p>Instead of attacking, solo up a sonic barrier: damage to you is reduced by d4 for d4 rounds.</p><p><em>Rulebook p.36–37</em></p>",
+  "role": "Guitar",
+  "category": "quantum",
+  "uses": {
+   "value": 1,
+   "max": 1,
+   "per": "day"
+  },
+  "test": {
+   "ability": "",
+   "dr": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

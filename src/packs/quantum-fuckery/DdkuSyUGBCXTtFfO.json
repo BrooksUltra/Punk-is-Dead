@@ -1,0 +1,26 @@
+{
+ "_id": "DdkuSyUGBCXTtFfO",
+ "_key": "!items!DdkuSyUGBCXTtFfO",
+ "name": "More Cowbell",
+ "type": "fuckery",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "system": {
+  "description": "<p>Reroll a failed test.</p><p><em>Rulebook p.38–39</em></p>",
+  "role": "Drums",
+  "category": "quantum",
+  "uses": {
+   "value": 2,
+   "max": 2,
+   "per": "day"
+  },
+  "test": {
+   "ability": "",
+   "dr": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

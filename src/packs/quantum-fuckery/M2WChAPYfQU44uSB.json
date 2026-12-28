@@ -1,0 +1,26 @@
+{
+ "_id": "M2WChAPYfQU44uSB",
+ "_key": "!items!M2WChAPYfQU44uSB",
+ "name": "Windmill",
+ "type": "fuckery",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "system": {
+  "description": "<p>A spinning close-up attack on every creature in range, d4 damage to each you hit.</p><p><em>Rulebook p.48–49</em></p>",
+  "role": "Breaker",
+  "category": "quantum",
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": ""
+  },
+  "test": {
+   "ability": "",
+   "dr": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

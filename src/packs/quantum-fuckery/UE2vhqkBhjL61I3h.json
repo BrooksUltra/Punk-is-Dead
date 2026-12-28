@@ -1,0 +1,26 @@
+{
+ "_id": "UE2vhqkBhjL61I3h",
+ "_key": "!items!UE2vhqkBhjL61I3h",
+ "name": "Mind Over Matter",
+ "type": "fuckery",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "system": {
+  "description": "<p>Move a medium object up to 25 ft with your mind.</p><p><em>Rulebook p.44–45</em></p>",
+  "role": "Emcee",
+  "category": "quantum",
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": ""
+  },
+  "test": {
+   "ability": "streetwise",
+   "dr": 14
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

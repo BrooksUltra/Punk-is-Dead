@@ -1,0 +1,26 @@
+{
+ "_id": "q4xyyHSjWtdYuIZB",
+ "_key": "!items!q4xyyHSjWtdYuIZB",
+ "name": "Tempo Match",
+ "type": "fuckery",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "system": {
+  "description": "<p>Add your ability modifier to a band mate's test of the same ability.</p><p><em>Rulebook p.46–47</em></p>",
+  "role": "DJ",
+  "category": "quantum",
+  "uses": {
+   "value": 2,
+   "max": 2,
+   "per": "day"
+  },
+  "test": {
+   "ability": "",
+   "dr": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

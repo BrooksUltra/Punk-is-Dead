@@ -1,0 +1,26 @@
+{
+ "_id": "R6dDRVzEabzlph2w",
+ "_key": "!items!R6dDRVzEabzlph2w",
+ "name": "Power Move",
+ "type": "fuckery",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "system": {
+  "description": "<p>After hitting, dash to another enemy engaged with a band mate and attack again while it's distracted.</p><p><em>Rulebook p.48–49</em></p>",
+  "role": "Breaker",
+  "category": "quantum",
+  "uses": {
+   "value": 2,
+   "max": 2,
+   "per": "day"
+  },
+  "test": {
+   "ability": "",
+   "dr": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "_id": "DWqzqo9BVTcKuXXE",
+ "_key": "!items!DWqzqo9BVTcKuXXE",
+ "name": "Bassist",
+ "type": "fuckery",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "system": {
+  "description": "<p>You and the drummer can share individual creativity points.</p><p><em>Rulebook p.36</em></p>",
+  "role": "Guitar",
+  "category": "speciality",
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": ""
+  },
+  "test": {
+   "ability": "",
+   "dr": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

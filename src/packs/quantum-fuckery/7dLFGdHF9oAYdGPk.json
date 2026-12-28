@@ -1,0 +1,26 @@
+{
+ "_id": "7dLFGdHF9oAYdGPk",
+ "_key": "!items!7dLFGdHF9oAYdGPk",
+ "name": "Calming Concerto",
+ "type": "fuckery",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "system": {
+  "description": "<p>A soothing tune takes the heat out of a situation.</p><p><em>Rulebook p.40–41</em></p>",
+  "role": "Keys",
+  "category": "quantum",
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": ""
+  },
+  "test": {
+   "ability": "presence",
+   "dr": 14
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "_id": "pHycYcfvfiduIhqC",
+ "_key": "!items!pHycYcfvfiduIhqC",
+ "name": "Shut 'Em Down",
+ "type": "fuckery",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "system": {
+  "description": "<p>Your bars send an enemy running for their life.</p><p><em>Rulebook p.44–45</em></p>",
+  "role": "Emcee",
+  "category": "quantum",
+  "uses": {
+   "value": 2,
+   "max": 2,
+   "per": "day"
+  },
+  "test": {
+   "ability": "presence",
+   "dr": 14
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

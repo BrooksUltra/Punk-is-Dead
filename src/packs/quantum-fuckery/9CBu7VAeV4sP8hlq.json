@@ -1,0 +1,26 @@
+{
+ "_id": "9CBu7VAeV4sP8hlq",
+ "_key": "!items!9CBu7VAeV4sP8hlq",
+ "name": "Push It",
+ "type": "fuckery",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "system": {
+  "description": "<p>Reroll a failed test (not an attack).</p><p><em>Rulebook p.44–45</em></p>",
+  "role": "Emcee",
+  "category": "quantum",
+  "uses": {
+   "value": 2,
+   "max": 2,
+   "per": "day"
+  },
+  "test": {
+   "ability": "",
+   "dr": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

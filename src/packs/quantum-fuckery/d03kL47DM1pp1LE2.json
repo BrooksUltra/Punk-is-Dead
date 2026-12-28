@@ -1,0 +1,26 @@
+{
+ "_id": "d03kL47DM1pp1LE2",
+ "_key": "!items!d03kL47DM1pp1LE2",
+ "name": "Arpeggio",
+ "type": "fuckery",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "system": {
+  "description": "<p>Float up to 50 ft for d4+2 minutes, then drift down safely.</p><p><em>Rulebook p.40–41</em></p>",
+  "role": "Keys",
+  "category": "quantum",
+  "uses": {
+   "value": 1,
+   "max": 1,
+   "per": "day"
+  },
+  "test": {
+   "ability": "",
+   "dr": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

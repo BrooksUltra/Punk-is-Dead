@@ -1,0 +1,26 @@
+{
+ "_id": "EgfCDQhnSdK8i8aC",
+ "_key": "!items!EgfCDQhnSdK8i8aC",
+ "name": "Lead",
+ "type": "fuckery",
+ "img": "systems/punk-is-dead/assets/icons/quantum.svg",
+ "system": {
+  "description": "<p>Fiddly handwork (lock picks, card tricks and so on) is only DR8.</p><p><em>Rulebook p.36</em></p>",
+  "role": "Guitar",
+  "category": "speciality",
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": ""
+  },
+  "test": {
+   "ability": "",
+   "dr": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}
