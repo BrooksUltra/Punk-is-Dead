@@ -1,0 +1,42 @@
+{
+ "_id": "2488xwtyQfNJLaBX",
+ "_key": "!actors!2488xwtyQfNJLaBX",
+ "name": "Root Blight",
+ "type": "badGuy",
+ "img": "systems/punk-is-dead/assets/icons/rootblight.svg",
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "prototypeToken": {
+  "name": "Root Blight",
+  "texture": {
+   "src": "systems/punk-is-dead/assets/icons/rootblight.svg"
+  },
+  "disposition": -1,
+  "actorLink": false
+ },
+ "system": {
+  "hp": {
+   "value": 5,
+   "max": 5
+  },
+  "morale": 0,
+  "armour": "",
+  "attacks": [
+   {
+    "name": "Claw",
+    "damage": "1d8",
+    "note": ""
+   },
+   {
+    "name": "Splinter shots",
+    "damage": "1d4",
+    "note": "Hits multiple creatures within 30 ft."
+   }
+  ],
+  "description": "<p>DR14 STREETWISE to spot. Only fights Fern Jungle folk if attacked first. Holds grudges.</p><p><em>Rulebook p.72</em></p>"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "Rgw3zysSAlRcaQPs",
+ "_key": "!actors!Rgw3zysSAlRcaQPs",
+ "name": "Splitter",
+ "type": "badGuy",
+ "img": "systems/punk-is-dead/assets/icons/splitter.svg",
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "prototypeToken": {
+  "name": "Splitter",
+  "texture": {
+   "src": "systems/punk-is-dead/assets/icons/splitter.svg"
+  },
+  "disposition": -1,
+  "actorLink": false
+ },
+ "system": {
+  "hp": {
+   "value": 6,
+   "max": 6
+  },
+  "morale": 0,
+  "armour": "",
+  "attacks": [
+   {
+    "name": "Lacerating whip",
+    "damage": "1d4",
+    "note": ""
+   },
+   {
+    "name": "Grapple",
+    "damage": "0",
+    "note": "DEFT DR12. Grappled targets cannot attack but may use an attack to break free (NNGH DR10), and are hit automatically."
+   }
+  ],
+  "description": "<p>DR14 STREETWISE to spot. When hit, on a d6 roll of 5–6 it splits in two and takes no damage.</p><p><em>Rulebook p.69</em></p>"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "_id": "ESRydiQtUHVd7M6Y",
+ "_key": "!actors!ESRydiQtUHVd7M6Y",
+ "name": "Black Hole Sun Zealot",
+ "type": "badGuy",
+ "img": "systems/punk-is-dead/assets/icons/zealot.svg",
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "prototypeToken": {
+  "name": "Black Hole Sun Zealot",
+  "texture": {
+   "src": "systems/punk-is-dead/assets/icons/zealot.svg"
+  },
+  "disposition": -1,
+  "actorLink": false
+ },
+ "system": {
+  "hp": {
+   "value": 10,
+   "max": 10
+  },
+  "morale": 8,
+  "armour": "",
+  "attacks": [
+   {
+    "name": "Quantum entanglement",
+    "damage": "0",
+    "note": "Target tests STREETWISE DR14 or the zealot can mimic one of their Quantum Fuckeries."
+   }
+  ],
+  "description": "<p>Eyes and ears of the Queen. The book lists no damaging attack.</p><p><em>Rulebook p.75</em></p>"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "QvgImvvuPXX9T6fN",
+ "_key": "!actors!QvgImvvuPXX9T6fN",
+ "name": "Stag Folk",
+ "type": "badGuy",
+ "img": "systems/punk-is-dead/assets/icons/stag.svg",
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "prototypeToken": {
+  "name": "Stag Folk",
+  "texture": {
+   "src": "systems/punk-is-dead/assets/icons/stag.svg"
+  },
+  "disposition": -1,
+  "actorLink": false
+ },
+ "system": {
+  "hp": {
+   "value": 8,
+   "max": 8
+  },
+  "morale": 8,
+  "armour": "2",
+  "attacks": [
+   {
+    "name": "Glaive",
+    "damage": "1d4+2",
+    "note": ""
+   },
+   {
+    "name": "Horns",
+    "damage": "1d4",
+    "note": "After a horn attack, the next attack against them gets +2."
+   }
+  ],
+  "description": "<p>Patrol in squads of d4+2. The book lists no HP: 8 is a placeholder.</p><p><em>Rulebook p.67</em></p>"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "PSwIZA4QUeOMh44A",
+ "_key": "!actors!PSwIZA4QUeOMh44A",
+ "name": "Flame Hound",
+ "type": "badGuy",
+ "img": "systems/punk-is-dead/assets/icons/hound.svg",
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "prototypeToken": {
+  "name": "Flame Hound",
+  "texture": {
+   "src": "systems/punk-is-dead/assets/icons/hound.svg"
+  },
+  "disposition": -1,
+  "actorLink": false
+ },
+ "system": {
+  "hp": {
+   "value": 8,
+   "max": 8
+  },
+  "morale": 7,
+  "armour": "",
+  "attacks": [
+   {
+    "name": "Bite",
+    "damage": "1d4",
+    "note": ""
+   },
+   {
+    "name": "Spicy lick (1/day)",
+    "damage": "1d4",
+    "note": "Sets you alight: d4 at the start of your attack round. Give up an attack to put it out."
+   }
+  ],
+  "description": "<p>Born in the Sheffield crucibles.</p><p><em>Rulebook p.65</em></p>"
+ }
+}

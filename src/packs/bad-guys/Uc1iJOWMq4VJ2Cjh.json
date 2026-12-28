@@ -1,0 +1,37 @@
+{
+ "_id": "Uc1iJOWMq4VJ2Cjh",
+ "_key": "!actors!Uc1iJOWMq4VJ2Cjh",
+ "name": "Batstard",
+ "type": "badGuy",
+ "img": "systems/punk-is-dead/assets/icons/batstard.svg",
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "prototypeToken": {
+  "name": "Batstard",
+  "texture": {
+   "src": "systems/punk-is-dead/assets/icons/batstard.svg"
+  },
+  "disposition": -1,
+  "actorLink": false
+ },
+ "system": {
+  "hp": {
+   "value": 7,
+   "max": 7
+  },
+  "morale": 0,
+  "armour": "1d3",
+  "attacks": [
+   {
+    "name": "Bite",
+    "damage": "1d4",
+    "note": "Bad blood: TOUGH DR12 or foul mood for d8 hours."
+   }
+  ],
+  "description": "<p>Flies. Carries nothing.</p><p><em>Rulebook p.63</em></p>"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "Em7AACXfmwxbJA36",
+ "_key": "!actors!Em7AACXfmwxbJA36",
+ "name": "Oonicorn",
+ "type": "badGuy",
+ "img": "systems/punk-is-dead/assets/icons/oonicorn.svg",
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "prototypeToken": {
+  "name": "Oonicorn",
+  "texture": {
+   "src": "systems/punk-is-dead/assets/icons/oonicorn.svg"
+  },
+  "disposition": -1,
+  "actorLink": false
+ },
+ "system": {
+  "hp": {
+   "value": 8,
+   "max": 8
+  },
+  "morale": 10,
+  "armour": "",
+  "attacks": [
+   {
+    "name": "Skewer",
+    "damage": "1d8",
+    "note": ""
+   },
+   {
+    "name": "Bite or kick",
+    "damage": "1d6",
+    "note": ""
+   }
+  ],
+  "description": "<p>Only found in the Fern Jungle.</p><p><em>Rulebook p.68</em></p>"
+ }
+}

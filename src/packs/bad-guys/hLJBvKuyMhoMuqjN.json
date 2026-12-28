@@ -1,0 +1,42 @@
+{
+ "_id": "hLJBvKuyMhoMuqjN",
+ "_key": "!actors!hLJBvKuyMhoMuqjN",
+ "name": "The First Wave",
+ "type": "badGuy",
+ "img": "systems/punk-is-dead/assets/icons/firstwave.svg",
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "prototypeToken": {
+  "name": "The First Wave",
+  "texture": {
+   "src": "systems/punk-is-dead/assets/icons/firstwave.svg"
+  },
+  "disposition": -1,
+  "actorLink": false
+ },
+ "system": {
+  "hp": {
+   "value": 4,
+   "max": 4
+  },
+  "morale": 0,
+  "armour": "1d4",
+  "attacks": [
+   {
+    "name": "Bayonet",
+    "damage": "1d4",
+    "note": ""
+   },
+   {
+    "name": "Bite",
+    "damage": "1d2",
+    "note": "Slow rot: TOUGH DR14 or lose d2 HP hourly. TOUGH DR12 after each bout to shake it."
+   }
+  ],
+  "description": "<p>Stays down 1 round, then rises with d4 HP; only fire ends it. DEFT DR6 to outrun.</p><p><em>Rulebook p.64</em></p>"
+ }
+}

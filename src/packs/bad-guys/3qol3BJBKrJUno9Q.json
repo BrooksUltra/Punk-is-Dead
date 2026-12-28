@@ -1,0 +1,37 @@
+{
+ "_id": "3qol3BJBKrJUno9Q",
+ "_key": "!actors!3qol3BJBKrJUno9Q",
+ "name": "Petrolhed",
+ "type": "badGuy",
+ "img": "systems/punk-is-dead/assets/icons/petrolhed.svg",
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "prototypeToken": {
+  "name": "Petrolhed",
+  "texture": {
+   "src": "systems/punk-is-dead/assets/icons/petrolhed.svg"
+  },
+  "disposition": -1,
+  "actorLink": false
+ },
+ "system": {
+  "hp": {
+   "value": 8,
+   "max": 8
+  },
+  "morale": 8,
+  "armour": "1d2",
+  "attacks": [
+   {
+    "name": "Tyre iron",
+    "damage": "1d2",
+    "note": ""
+   }
+  ],
+  "description": "<p>Can repair any vehicle for food, fuel or parts.</p><p><em>Rulebook p.70</em></p>"
+ }
+}

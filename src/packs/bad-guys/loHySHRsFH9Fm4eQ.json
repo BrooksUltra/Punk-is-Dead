@@ -1,0 +1,37 @@
+{
+ "_id": "loHySHRsFH9Fm4eQ",
+ "_key": "!actors!loHySHRsFH9Fm4eQ",
+ "name": "Equestripunk",
+ "type": "badGuy",
+ "img": "systems/punk-is-dead/assets/icons/equestripunk.svg",
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "prototypeToken": {
+  "name": "Equestripunk",
+  "texture": {
+   "src": "systems/punk-is-dead/assets/icons/equestripunk.svg"
+  },
+  "disposition": -1,
+  "actorLink": false
+ },
+ "system": {
+  "hp": {
+   "value": 6,
+   "max": 6
+  },
+  "morale": 0,
+  "armour": "1d2",
+  "attacks": [
+   {
+    "name": "Longsword",
+    "damage": "1d8",
+    "note": ""
+   }
+  ],
+  "description": "<p>DR14 to hit while mounted.</p><p><em>Rulebook p.71</em></p>"
+ }
+}

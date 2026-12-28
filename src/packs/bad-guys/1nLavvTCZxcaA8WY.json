@@ -1,0 +1,37 @@
+{
+ "_id": "1nLavvTCZxcaA8WY",
+ "_key": "!actors!1nLavvTCZxcaA8WY",
+ "name": "Jackers (Petrolhed scavenger)",
+ "type": "badGuy",
+ "img": "systems/punk-is-dead/assets/icons/petrolhed.svg",
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "prototypeToken": {
+  "name": "Jackers (Petrolhed scavenger)",
+  "texture": {
+   "src": "systems/punk-is-dead/assets/icons/petrolhed.svg"
+  },
+  "disposition": -1,
+  "actorLink": false
+ },
+ "system": {
+  "hp": {
+   "value": 8,
+   "max": 8
+  },
+  "morale": 8,
+  "armour": "1d2",
+  "attacks": [
+   {
+    "name": "Tyre iron",
+    "damage": "1d2",
+    "note": ""
+   }
+  ],
+  "description": "<p>d4 of them man a road block.</p><p><em>Rulebook p.58</em></p>"
+ }
+}

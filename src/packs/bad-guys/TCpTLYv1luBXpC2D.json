@@ -1,0 +1,42 @@
+{
+ "_id": "TCpTLYv1luBXpC2D",
+ "_key": "!actors!TCpTLYv1luBXpC2D",
+ "name": "Gurt Wyrm",
+ "type": "badGuy",
+ "img": "systems/punk-is-dead/assets/icons/wyrm.svg",
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "prototypeToken": {
+  "name": "Gurt Wyrm",
+  "texture": {
+   "src": "systems/punk-is-dead/assets/icons/wyrm.svg"
+  },
+  "disposition": -1,
+  "actorLink": false
+ },
+ "system": {
+  "hp": {
+   "value": 25,
+   "max": 25
+  },
+  "morale": 10,
+  "armour": "1d4",
+  "attacks": [
+   {
+    "name": "Bite",
+    "damage": "1d6",
+    "note": ""
+   },
+   {
+    "name": "Tail sting (2/day)",
+    "damage": "1d6",
+    "note": "TOUGH DR12 or paralysed for d2 hours."
+   }
+  ],
+  "description": "<p>Will negotiate, but only trades in food.</p><p><em>Rulebook p.66</em></p>"
+ }
+}

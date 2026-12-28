@@ -1,0 +1,42 @@
+{
+ "_id": "XM0pDQ3fooZEkef6",
+ "_key": "!actors!XM0pDQ3fooZEkef6",
+ "name": "Woebot",
+ "type": "badGuy",
+ "img": "systems/punk-is-dead/assets/icons/woebot.svg",
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "prototypeToken": {
+  "name": "Woebot",
+  "texture": {
+   "src": "systems/punk-is-dead/assets/icons/woebot.svg"
+  },
+  "disposition": -1,
+  "actorLink": false
+ },
+ "system": {
+  "hp": {
+   "value": 6,
+   "max": 6
+  },
+  "morale": 0,
+  "armour": "",
+  "attacks": [
+   {
+    "name": "Kick, punch or headbutt",
+    "damage": "1d2",
+    "note": ""
+   },
+   {
+    "name": "Emergency detonation",
+    "damage": "1d10",
+    "note": "Remote trigger, everything within 20 ft."
+   }
+  ],
+  "description": "<p>Goes rogue more than 300 ft from its control centre.</p><p><em>Rulebook p.73</em></p>"
+ }
+}

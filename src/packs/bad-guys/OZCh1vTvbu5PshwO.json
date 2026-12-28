@@ -1,0 +1,37 @@
+{
+ "_id": "OZCh1vTvbu5PshwO",
+ "_key": "!actors!OZCh1vTvbu5PshwO",
+ "name": "Literal Corporate Vampire",
+ "type": "badGuy",
+ "img": "systems/punk-is-dead/assets/icons/lcv.svg",
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "prototypeToken": {
+  "name": "Literal Corporate Vampire",
+  "texture": {
+   "src": "systems/punk-is-dead/assets/icons/lcv.svg"
+  },
+  "disposition": -1,
+  "actorLink": false
+ },
+ "system": {
+  "hp": {
+   "value": 12,
+   "max": 12
+  },
+  "morale": 8,
+  "armour": "",
+  "attacks": [
+   {
+    "name": "Bite",
+    "damage": "1d4",
+    "note": "If blood is fed to the victim: TOUGH DR12 or turn into middle management."
+   }
+  ],
+  "description": "<p>At 0 HP it does not die; it returns to 1 HP after d10 rounds unless beheaded. Loot: d20 £.</p><p><em>Rulebook p.62</em></p>"
+ }
+}
