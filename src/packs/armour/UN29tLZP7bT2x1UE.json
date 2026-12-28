@@ -1,0 +1,23 @@
+{
+ "_id": "UN29tLZP7bT2x1UE",
+ "_key": "!items!UN29tLZP7bT2x1UE",
+ "name": "Kevlar, kneepads, DMs and gloves",
+ "type": "armour",
+ "img": "systems/punk-is-dead/assets/icons/kevlar.svg",
+ "system": {
+  "description": "<p>Soaks d6. DR+4 on DEFT tests, but dodging is only DR+2.</p><p><em>Rulebook p.30–31</em></p>",
+  "reduction": "1d6",
+  "price": 200,
+  "deftPenalty": 4,
+  "defenceAdjust": -2,
+  "isShield": false,
+  "breakable": false,
+  "equipped": true,
+  "broken": false
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

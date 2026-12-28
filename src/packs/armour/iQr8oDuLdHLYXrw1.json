@@ -1,0 +1,23 @@
+{
+ "_id": "iQr8oDuLdHLYXrw1",
+ "_key": "!items!iQr8oDuLdHLYXrw1",
+ "name": "Denim",
+ "type": "armour",
+ "img": "systems/punk-is-dead/assets/icons/denim.svg",
+ "system": {
+  "description": "<p>Soaks d2 damage.</p><p><em>Rulebook p.30–31</em></p>",
+  "reduction": "1d2",
+  "price": 20,
+  "deftPenalty": 0,
+  "defenceAdjust": 0,
+  "isShield": false,
+  "breakable": false,
+  "equipped": true,
+  "broken": false
+ },
+ "effects": [],
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}
